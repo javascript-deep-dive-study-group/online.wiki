@@ -5,3 +5,4 @@
 
 # 1주차 
 - [22장: this @김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week01/김유철)
+- [22장: this @김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week01/테스트)
