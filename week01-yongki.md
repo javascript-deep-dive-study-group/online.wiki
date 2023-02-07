@@ -17,6 +17,8 @@ console.log(A.state); // +++ 1.
 console.log(B.state); // +++ 2.
 ```
 
+결과값은 다음과 같습니다.
+
 ```js
 changed // +++ 1.
 unchanged // +++ 2.
@@ -26,7 +28,7 @@ unchanged // +++ 2.
 
 만약 JS가 참조에 의한 전달(pass by reference)이라면 2번이 갱신되야 합니다.
 
-위 예제를 통해 JS는 공유에 의한 전달(pass by sharing)라고 할 수 있습니다.
+JS는 공유에 의한 전달(pass by sharing)입니다.
 
 공유에 의한 전달은 
 
