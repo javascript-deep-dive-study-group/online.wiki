@@ -7,3 +7,4 @@
 - [22장: this @김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week01-yoochul)
 - [12장: 함수 @김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week01-jeongsik)
 - [11장: 원시 값과 객체의 비교 @김용기](https://github.com/javascript-deep-dive-study-group/online/wiki/week01-yongki)
+- [15장: let, const 키워드와 블록 레벨 스코프 @이숙경](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-sukkyeong)
