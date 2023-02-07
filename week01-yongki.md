@@ -1,6 +1,6 @@
 # 11장: 원시 값과 객체의 비교
 
-[__발표자료 확인하러가기__](https://slides.com/yongki150/deck-58a9bd)
+[_발표자료 확인하러가기_](https://slides.com/yongki150/deck-58a9bd)
 
 ## 의문점
 
