@@ -19,4 +19,4 @@
 
 ## 참고문헌
 
-> [_참조형 생활코딩 토론글 바로가기_](https://www.facebook.com/groups/codingeverybody/permalink/9050128701694252)
+> [_JS 참조형에 대한 생활코딩 토론글 바로가기_](https://www.facebook.com/groups/codingeverybody/permalink/9050128701694252)
