@@ -42,7 +42,7 @@ console.log(add1(1,2)) // ReferenceError: add1 is not defined
 let add1 = function (x,y) {
   return x+y
 }
-```
+
 // case2)
 console.log(add2) // ReferenceError: add2 is not defined
 console.log(add2(1,2)) // ReferenceError: add2 is not defined
@@ -56,7 +56,7 @@ console.log(add3(1,2)) // TypeError: add is not a function
 var add3 = function (x,y) {
   return x+y
 }
-
+```
 
 // 3. 화살표 함수 (anonymous)
 - 표기 방법, 내부 동작 간략화
@@ -72,19 +72,21 @@ let add1 = (x,y) => x+y
 let add2 = (x,y) => {
   return x+y
 }
+```
 
 // 4. Function 생성자 함수 (anonymous)
 - 일반적인 방식 아님
 - 클로저를 생성하지 않음
 ```javascript
 let add = new Function('x', 'y', 'return x+y')
-
+```
 
 # 12.5 함수 호출
 ## 12.5.1~12.5.3 매개변수와 인수
-용어정리
+- 용어정리
 ![image](https://user-images.githubusercontent.com/63498876/219761294-ba3dee3f-b1cd-4987-b4f8-b57b99c45f97.png)
-
+- 매개변수 최대 개수(권장): 2개 이하
+- 인수 확인
 ```javascript
 function add(x,y) {
   console.log(arguments)
@@ -106,12 +108,19 @@ console.log(add(1,2,3,4))
 // object
 // 1
 // 3
+```
 
-## 12.5.2 인수 확인
-## 12.5.3 매개변수의 최대 개수
 ## 12.5.4 반환문
+- 함수 실행을 중단 및 몸체 빠져나감.
+- return 키워드 뒤에 오는 표현식을 평가해 반환
+- 함수 가장 마지막줄에 return undefiend 생략되어 있음
+- 함수 몸체 내부에서만 사용 가능
 
 # 12.6 참조에 의한 전달과 외부 상태의 변경
+- 함수는 객체이기 때문에 참조값을 전달함 (ref. p151) <BR/>
+  즉, 얕은 복사가 되어 전달 받은 참조값에 의해 원본 객체가 변경될 수 있음
+- 원본 변경을 방지하기 위해선 깊은 복사, 순수 함수 사용 권장
+
 
 # 12.7 다양한 함수의 형태
 ## 12.7.1 즉시 실행 함수
