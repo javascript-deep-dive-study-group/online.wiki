@@ -1,4 +1,7 @@
 # 12.1 함수란
+![image](https://user-images.githubusercontent.com/63498876/219741349-8ab225d8-8a02-4d59-ae4f-df723490229c.png)
+
+
 
 # 12.2 함수를 사용하는 이유
 
