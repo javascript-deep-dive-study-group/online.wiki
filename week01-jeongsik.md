@@ -26,6 +26,7 @@ console.log(add(2,3)) // 5
 function add(x,y) {
   return x+y
 }
+```
 
 // 2. 함수 표현식 (anonymous or named)
 - 표현식인 문(값)
@@ -41,7 +42,7 @@ console.log(add1(1,2)) // ReferenceError: add1 is not defined
 let add1 = function (x,y) {
   return x+y
 }
-
+```
 // case2)
 console.log(add2) // ReferenceError: add2 is not defined
 console.log(add2(1,2)) // ReferenceError: add2 is not defined
