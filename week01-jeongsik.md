@@ -10,30 +10,60 @@
 - 코드 신뢰성
 
 # 12.3 함수 리터럴
-👈p51 리터럴: 문자 또는 약속된 기호를 사용해 값을 생성하는 표기법(notation)<BR />
+👈p51 리터럴: 문자 또는 약속된 기호를 사용해 값을 생성하는 표기법(notation)<BR/>
 즉, 함수 리터럴은 함수를 작성하는 표기 방법이다.<BR/>
-함수 리터럴도 평가되어 값을 생성하며, 이 값은 객체다. **즉 함수는 객체다.**<BR />
-
+함수 리터럴도 평가되어 값을 생성하며, 이 값은 객체다. **즉 함수는 객체다.**<BR/>
 
 # 12.4 함수 정의
-```javascript
+## 12.4.1~12.4.5
 // 1. 함수 선언문 (named)
+- 표현식이 아닌 문 (즉 값으로 사용되지 않음. 변수에 할당 안됨)
+- 변수 호이스팅, 함수 호이스팅
+
+```javascript
+console.log(add) // f add(x,y)...
+console.log(add(2,3)) // 5
 function add(x,y) {
   return x+y
 }
 
 // 2. 함수 표현식 (anonymous or named)
+- 표현식인 문(값)
+- 값이기 때문에 변수에 할당하거나 피연산자 사용 가능
+- 함수 리터럴 표현식 (함수 리터럴로 생성한 함수 객체를 변수에 할당해서 정의한 방식)
+- 변수 호이스팅
+- 함수 호이스팅 안됨. 그렇기 때문에 함수 선언문보다 함수 표현식 사용 권장
+
+```javascript
 // case1)
+console.log(add1) // ReferenceError: add1 is not defined (변수 호이스팅은 적용됐음. 변수 선언은 됐으나 초기화가 되지 않은 TDZ 상태이기 떄문에 에러 발생)
+console.log(add1(1,2)) // ReferenceError: add1 is not defined
 let add1 = function (x,y) {
   return x+y
 }
 
 // case2)
+console.log(add2) // ReferenceError: add2 is not defined
+console.log(add2(1,2)) // ReferenceError: add2 is not defined
 let add2 = function add(x,y) {
   return x+y
 }
 
+// case3)
+console.log(add3) // undefiend (변수 호이스팅 적용)
+console.log(add3(1,2)) // TypeError: add is not a function
+var add3 = function (x,y) {
+  return x+y
+}
+
+
 // 3. 화살표 함수 (anonymous)
+- 표기 방법, 내부 동작 간략화
+- this 바인딩 다름
+- prototype 프로퍼티 없음
+- argument 객체 생성 안함
+
+```javascript
 // case1)
 let add1 = (x,y) => x+y
 
@@ -43,17 +73,39 @@ let add2 = (x,y) => {
 }
 
 // 4. Function 생성자 함수 (anonymous)
+- 일반적인 방식 아님
+- 클로저를 생성하지 않음
+```javascript
 let add = new Function('x', 'y', 'return x+y')
 
 
-## 12.4.1 함수 선언문
-## 12.4.2 함수 표현식
-## 12.4.3 함수 생성 시점과 함수 호이스팅
-## 12.4.4 함수 Function 생성자 함수
-## 12.4.5 함수 화살표 함수
-
 # 12.5 함수 호출
-## 12.5.1 매개변수와 인수
+## 12.5.1~12.5.3 매개변수와 인수
+용어정리
+![image](https://user-images.githubusercontent.com/63498876/219761294-ba3dee3f-b1cd-4987-b4f8-b57b99c45f97.png)
+
+```javascript
+function add(x,y) {
+  console.log(arguments)
+  console.log(typeof arguments)
+  console.log(arguments[0])
+  return x + y
+}
+console.log(add(1,2)) 
+// Arguments(2) [1, 2, callee: f, ....]
+// object
+// 1
+// 3
+
+console.log(add(1))
+// NaN
+
+console.log(add(1,2,3,4))
+// Arguments(4) [1, 2, 3, 4 callee: f, ....]
+// object
+// 1
+// 3
+
 ## 12.5.2 인수 확인
 ## 12.5.3 매개변수의 최대 개수
 ## 12.5.4 반환문
