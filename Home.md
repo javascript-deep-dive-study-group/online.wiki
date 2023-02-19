@@ -15,4 +15,4 @@
 - [@김용기](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-yongki)
 - [@이숙경](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-sukkyeong)
 - [@조중우](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-jwcho)
-- [@김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-yoochul)
+- [24장: 클로저 @김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-yoochul)
