@@ -1,6 +1,6 @@
 # 12.1 함수란
 ![image](https://user-images.githubusercontent.com/63498876/219741349-8ab225d8-8a02-4d59-ae4f-df723490229c.png)
-- 객체
+- 객체(값)
 - 재료를 투입받아 제품을 생산하는 기계
 
 # 12.2 함수를 사용하는 이유
@@ -124,7 +124,66 @@ console.log(add(1,2,3,4))
 
 # 12.7 다양한 함수의 형태
 ## 12.7.1 즉시 실행 함수
+ - 단 한번만 호출 가능
+ - 실행 컨텍스트 효율성을 위해 사용
+```javascript
+// 익명함수
+(function () {
+  var a = 3;
+  var b= 5;
+  return a*b;
+}());
+
+// 기명함수
+(function foo () {
+  var a = 3;
+  var b= 5;
+  return a*b;
+}());
+
+foo() // ReferenceError: foo is not defined
+```
 ## 12.7.2 재귀 함수
-## 12.7.3 중첩 함수
+```javascript
+ - 함수 내부에서 동일한 함수를 부를 때 사용(내부에서 함수를 호출할 때 식별자(변수명)이 아닌 함수이름 사용)
+ - 웬만하면 재귀함수보다 for, while문으로 사용하는 것이 좋음
+ - 무한루프에 빠지면 스택 오버플로 에러 발생
+function countdown(n) {
+  for (var i =n; i>=0; i--) console.log(i);
+}
+```
+## 12.7.3 중첩 함수(내부 함수)
+ - 함수 내부에 정의된 함수
 ## 12.7.4 콜백 함수
+ - 어떠한 조건에서 호출되어지는 함수
+```javascript
+// case1) 익명함수
+document.getElementById('myButton').addEventListener('click', function() {
+  console.log('button clicked!');
+})
+
+// case2) 기명함수
+function printText() {
+  console.log('button clicked!');
+}
+document.getElementById('myButton').addEventListener('click', printText);
+
+```
 ## 12.7.5 순수 함수와 비순수 함수
+### 순수 함수
+ - 외부 상태에 따라 함수 결과 변하지 않음
+ - 즉 매개변수가 같으면 무조건 동일한 리턴값
+```javascript
+function increase(n) {
+  return ++n;
+}
+```
+### 비순수 함수
+ - 외부 상태에 따라 함수 결과 변경 가능함
+ - 동일한 매개변수가 들어와도 결과 달라질 수 있음
+```javascript
+var count = 0
+function increase() {
+return ++count;
+}
+```
