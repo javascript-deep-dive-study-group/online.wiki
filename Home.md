@@ -9,3 +9,10 @@
 - [11장: 원시 값과 객체의 비교 @김용기](https://github.com/javascript-deep-dive-study-group/online/wiki/week01-yongki)
 - [15장: let, const 키워드와 블록 레벨 스코프 @이숙경](https://github.com/javascript-deep-dive-study-group/online/wiki/week01-sukkyeong)
 - [14장: 전역변수의 문제점 @조중우](https://github.com/javascript-deep-dive-study-group/online/wiki/week01-jwcho)
+
+# 2주차
+- [@김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-jeongsik)
+- [@김용기](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-yongki)
+- [@이숙경](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-sukkyeong)
+- [@조중우](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-jwcho)
+- [@김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-yoochul)
