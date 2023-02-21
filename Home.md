@@ -11,7 +11,7 @@
 - [14장: 전역변수의 문제점 @조중우](https://github.com/javascript-deep-dive-study-group/online/wiki/week01-jwcho)
 
 # 2주차
-- [@김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-jeongsik)
+- [19장 프로토타입 @김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-jeongsik)
 - [21장: 빌트인 객체 @김용기](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-yongki)
 - [@이숙경](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-sukkyeong)
 - [@조중우](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-jwcho)
