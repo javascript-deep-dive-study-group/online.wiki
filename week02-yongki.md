@@ -27,9 +27,20 @@ ECMAScript 사양으로 정의되지 않은 객체이며, JS를 실행하는 환
 cf. 브라우저 환경: Web API(XMLHttpRequest 객체 등), 노드 환경: 호스트 API(Erros 객체 등)
 ```
 
-let, const 키워드로 선언한 전역 변수는 렉시컬 환경의 선언적 환경 레코드에 존재하므로, 전역 객체의 프로퍼티가 아닙니다.
+var가 아닌 let, const 키워드로 선언한 전역 변수는 다음과 같이 별도(`선언적 환경 레코드: Declarative Environment Record`)로 관리하기 때문에, 전역 객체의 프로퍼티가 아닙니다.
 
-> _자료 필요_
+![image](https://user-images.githubusercontent.com/53007747/220528834-16a53b2f-8ea7-4dff-85bd-074974fe6b07.png)
+
+별도로 관리하는 이유를 저는 
+
+```
+var 키워드와 같이 하위 호환성을 지키면서 let, const 키워드의 개념도 사용해야하니까 별도로 관리한다고 생각했습니다.
+```
+
+chatCPT를 통해 얻은 답은 
+
+```
+```
 
 ### 암묵적 전역
 
