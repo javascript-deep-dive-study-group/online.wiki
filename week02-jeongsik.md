@@ -124,9 +124,63 @@ console.log(arr.__proto__.__proto__ === obj1.__proto__) // true
  - 상속과 프로퍼티 검색을 위한 메커니즘
 
 
-# 오버라이딩과 프로퍼티 섀도잉
+# 19.8 오버라이딩과 프로퍼티 섀도잉
+ - 오버라이딩: 상위 클래스가 가지고 있는 메서드를 하위 클래스가 재정의하여 사용하는 방식
+ - 프로퍼티 섀도잉: 오버라이딩(상속 관계)에 의해 상위 클래스의 프로퍼티가 가려지는 현상
+ - 오버로딩: 함수 이름은 동일하지만 매개변수의 타입 또는 개수에 따라 다른 메서드를 구현 (자바스크립트 지원 x)
+
 ```javascript
+const Person = (function () {
+    // 생성자 함수
+    function Person(name) {
+        this.name = name;
+    }
+
+    // 프로토타입 메서드
+    Person.prototype.sayHello = function () {
+        console.log(`Hi! My name is ${this.name}`);
+    };
+
+    // 생성자 함수를 반환
+    return Person;
+})();
+
+const me = new Person("Lee");
+
+// 인스턴스 메서드
+me.sayHello = function () {
+    console.log(`Hey! My name is ${this.name}`);
+};
+
+// 인스턴스 메서드가 호출된다. 프로토타입 메서드는 인스턴스 메서드에 의해 가려진다.
+me.sayHello(); // Hey! My name is Lee
 ```
+
+![image](https://user-images.githubusercontent.com/63498876/221403637-9b85889c-3e67-44d0-ae6c-18d916ed7d10.png)
+
+
+# 19.9 프로토타입의 교체
+```javascript
+const Person = (function () {
+    function Person(name) {
+        this.name = name;
+    }
+
+    // ① 생성자 함수의 prototype 프로퍼티를 통해 프로토타입을 교체
+    Person.prototype = {
+        sayHello() {
+            console.log(`Hi! My name is ${this.name}`);
+        },
+    };
+
+    return Person;
+})();
+
+const me = new Person("Lee");
+
+
+```
+![image](https://user-images.githubusercontent.com/63498876/221403798-a2c799da-f5e1-4004-8693-20ae88fc7b12.png)
 
 
 # instanceof 연산자
