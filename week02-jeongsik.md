@@ -223,6 +223,9 @@ function Circle(radius) {
 const c1 = new Circle(3)
 
 console.log(c1 instanceof Circle) // true
+console.log(c1.__proto__ instanceof Circle) // false
+console.log(c1 instanceof Object) // true
+console.log(c1.__proto__ instanceof Object) // true
 console.log(c1.__proto__ instanceof c1.__proto__.__proto__.constructor) // true
 ```
 
