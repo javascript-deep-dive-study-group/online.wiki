@@ -214,6 +214,17 @@ const me = new Person("Lee");
 # 19.10 instanceof 연산자
 ### **객체 instanceof 생성자 함수**
 -> 객체의 프로토타입 체인에 생성자 함수 prototype에 바인딩된 객체가 있어야 true
+<BR/>
+
+```javascript
+function Circle(radius) {
+    this.radius = radius;
+}
+const c1 = new Circle(3)
+
+console.log(c1 instanceof Circle) // true
+console.log(c1.__proto__ instanceof c1.__proto__.__proto__.constructor) // true
+```
 
 <BR/>
 
