@@ -28,6 +28,7 @@ const circle2 = {
         return 3.14 * this.radius ** 2;
     },
 };
+// 메서드 수정 불가(함수 재정의 필요)
 
 console.log(circle1.getArea()); // 78.53981633974483
 console.log(circle2.getArea()); // 314.1592653589793
