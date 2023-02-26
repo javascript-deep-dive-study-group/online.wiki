@@ -97,10 +97,12 @@ const me = new Person("Lee");
 console.log(me.__proto__ === Person.prototype); // true
 console.log(Object.getPrototypeOf(me) === Person.prototype); // true
 console.log(me.constructor === Person); // true
+```
+
+<BR/>
 
 ![image](https://user-images.githubusercontent.com/63498876/221402835-4612648a-90a6-4596-bcdf-684b4c03e2be.png)
 
-```
 <BR/>
 
 
