@@ -1,6 +1,7 @@
 # 19장 프로토타입
 
-# 프로토타입 쓰는 이유
+
+## 프로토타입 쓰는 이유
  - 객체지향 프로그래밍 (상속, 클래스 등 활용)
  - 메모리 절약
 
@@ -72,11 +73,13 @@ console.log(circle2.getArea()); // 314.1592653589793
 ```
 
  - **자바스크립트는 프로토타입을 기반으로 상속을 구현한다.**
+<BR/>
 ![image](https://user-images.githubusercontent.com/63498876/221401921-68b7206c-548a-49c2-9d22-5d8296207d40.png)
-
+<BR/>
 ![image](https://user-images.githubusercontent.com/63498876/221401864-0be8438a-222d-41dc-9227-b4a41b195d0f.png)
 
-# 프로토타입 객체
+
+# 19.3 프로토타입 객체
 
 
 ```javascript
@@ -96,6 +99,7 @@ console.log(me.constructor === Person); // true
 ```
 
 
+
 # 19.6 객체 생성 방식과 프로토타입의 결정
 ```javascript
 const obj1 = { x: 1 }
@@ -109,6 +113,7 @@ console.log(obj1.__proto__.constructor === obj2.__proto__.constructor) // true
 console.log(obj1.constructor === obj2.constructor) // true
 
 ```
+
 ![image](https://user-images.githubusercontent.com/63498876/221402915-7f7458dd-a4fd-4c30-b120-09bff23a0766.png)
 
 
@@ -120,8 +125,10 @@ console.log(arr.__proto__.__proto__ === obj1.__proto__) // true
 ![image](https://user-images.githubusercontent.com/63498876/221403342-a6320356-74a3-4707-80d0-9f9e7f1b5817.png)
 
 
+
 # 19.7 프로토타입 체인
  - 상속과 프로퍼티 검색을 위한 메커니즘
+
 
 
 # 19.8 오버라이딩과 프로퍼티 섀도잉
