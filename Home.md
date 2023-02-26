@@ -15,3 +15,10 @@
 - [21장: 빌트인 객체 @김용기](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-yongki)
 - [16장: 프로퍼티 어트리뷰트@조중우](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-jwcho)
 - [24장: 클로저 @김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-yoochul)
+
+# 3주차
+- [@김용기](https://github.com/javascript-deep-dive-study-group/online/wiki/week03-yongki)
+- [@이숙경](https://github.com/javascript-deep-dive-study-group/online/wiki/week03-sukkyeong)
+- [@조중우](https://github.com/javascript-deep-dive-study-group/online/wiki/week03-jwcho)
+- [25장: 클래스 @김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week03-yoochul)
+- [@김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week03-jeongsik)
