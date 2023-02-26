@@ -182,7 +182,51 @@ const me = new Person("Lee");
 ```
 ![image](https://user-images.githubusercontent.com/63498876/221403798-a2c799da-f5e1-4004-8693-20ae88fc7b12.png)
 
+-> 프로토타입 교체를 통해 객체 간의 상속 관계를 동적으로 변경하는 것은 꽤나 번거롭다.
+따라서 프로토타입은 직접 교체하지 않는 것이 좋다.
 
-# instanceof 연산자
+# 19.10 instanceof 연산자
+### **객체 instanceof 생성자 함수**
+-> 객체의 프로토타입 체인에 생성자 함수 prototype에 바인딩된 객체가 있어야 true
+
+
+# 19.11 직접 상속
+## 19.11.1 Object.create에 의한 직접 상속
+ - Object.create(): 상속 관계를 만들기 위해 사용되는 경우가 많음
+ - 생성자 함수: 객체를 생성하면서 프로퍼티를 초기화하는 용도로 사용됨
+
+
 ```javascript
+const myProto = { x: 10 };
+const obj = Object.create(myProto);
+
+console.log(obj.x); // 10
+console.log(Object.getPrototypeOf(obj) === myProto); // true
 ```
+
+생성자 함수를 써서 위 코드와 같이 상속관계를 만든다면 훨씬 복잡해진다.
+
+```javascript
+function MyProto(number) {
+  this.x = number
+}
+const myProto = new MyProto(10)
+Object.setPrototypeOf(obj, myProto)
+
+console.log(obj.x); // 10
+console.log(Object.getPrototypeOf(obj) === myProto); // true
+```
+![image](https://user-images.githubusercontent.com/63498876/221405251-a2f55461-99cb-4591-99b3-4273f5e11dbe.png)
+
+```javascript
+const myProto = { x: 10 };
+
+const obj = {
+    y: 20,
+    __proto__: myProto,
+};
+
+console.log(obj.x, obj.y); // 10 20
+console.log(Object.getPrototypeOf(obj) === myProto); // true
+```
+
