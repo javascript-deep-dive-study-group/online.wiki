@@ -101,7 +101,7 @@ console.log(me.constructor === Person); // true
 
 <BR/>
 
-![image](https://user-images.githubusercontent.com/63498876/221406818-d971a4cb-f04c-4596-8a3d-40b48af0d482.png)
+![image](https://user-images.githubusercontent.com/63498876/221407643-27260363-81cc-4db2-9f86-82781f6fca84.png)
 
 <BR/>
 
