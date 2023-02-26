@@ -233,12 +233,12 @@ console.log(c1.__proto__ instanceof c1.__proto__.__proto__.constructor) // true
 
 # 19.11 직접 상속
 ## 19.11.1 Object.create에 의한 직접 상속
-Object.create 장점 <BR/>
+### Object.create 장점 <BR/>
  - new 연산자 없이 객체 생성 가능
  - 프로토타입을 지정하면서 객체 생성
  - 객체 리터럴에 의해 생성된 객체도 상속받을 수 있음
 
-Object.create vs 생성자 함수 <BR/>
+### Object.create vs 생성자 함수 <BR/>
  - Object.create(): 상속 관계를 만들기 위해 사용되는 경우가 많음
  - 생성자 함수: 객체를 생성하면서 프로퍼티를 초기화하는 용도로 사용됨
 
