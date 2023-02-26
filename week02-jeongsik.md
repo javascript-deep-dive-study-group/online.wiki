@@ -73,9 +73,9 @@ console.log(circle2.getArea()); // 314.1592653589793
 ```
 
  - **자바스크립트는 프로토타입을 기반으로 상속을 구현한다.**
-<BR/>
+
 ![image](https://user-images.githubusercontent.com/63498876/221401921-68b7206c-548a-49c2-9d22-5d8296207d40.png)
-<BR/>
+
 ![image](https://user-images.githubusercontent.com/63498876/221401864-0be8438a-222d-41dc-9227-b4a41b195d0f.png)
 
 
