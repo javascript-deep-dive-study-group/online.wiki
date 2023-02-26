@@ -94,12 +94,12 @@ function outer() {
 const innerFunc = outer(); 
 innerFunc(); 
 ```
+![image1](https://user-images.githubusercontent.com/49010295/221409003-1efb29c9-e74d-43b3-bb89-a636ef83c860.png)
 
-![image-20230225195316961](/Users/yoochulkim/Library/CloudStorage/OneDrive-ScientificGamesCorporation/1 IT 공부/4 스터디/모던 JS 딥다이브/2주차/24장 클로저/typora-assets/image-20230225195316961.png)
 
 외부함수 outer가 소멸되도 inner에 남아있다.
 
-![image-20230225195648024](/Users/yoochulkim/Library/CloudStorage/OneDrive-ScientificGamesCorporation/1 IT 공부/4 스터디/모던 JS 딥다이브/2주차/24장 클로저/typora-assets/image-20230225195648024.png)
+![image2](https://user-images.githubusercontent.com/49010295/221409011-ef05b46f-b6aa-4b1a-a1a9-9d9b3c447b38.png)
 
 자바스크립트의 모든 함수는 상위 스코프를 기억하므로 이론적으로 모든 함수는 클로저다. 하지만 일반적으로 모든 함수를 클로저라고 하지는 않는다. 아래 경우 개발자도구에서 보면 Closure가 추가되어 있지않다.
 
