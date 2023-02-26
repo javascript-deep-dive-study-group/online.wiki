@@ -234,6 +234,9 @@ console.log(Object.getPrototypeOf(obj) === myProto); // true
 ```
 ![image](https://user-images.githubusercontent.com/63498876/221405251-a2f55461-99cb-4591-99b3-4273f5e11dbe.png)
 
+
+## 19.11.2 객체 리터럴 내부에서 __proto__에 의한 직접 상속
+
 ```javascript
 const myProto = { x: 10 };
 
