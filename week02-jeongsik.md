@@ -213,7 +213,7 @@ const me = new Person("Lee");
 
 # 19.10 instanceof 연산자
 ### **객체 instanceof 생성자 함수**
--> 객체의 프로토타입 체인에 생성자 함수 prototype에 바인딩된 객체가 있어야 true
+-> "생성자 함수" prototype에 바인딩된 객체 === "객체" 프로토타입 체인의 객체들 중 하나
 <BR/>
 
 ```javascript
