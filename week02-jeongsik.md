@@ -129,11 +129,13 @@ console.log(arr.__proto__.__proto__ === obj1.__proto__) // true
 
 
 <BR/>
+
 # 19.7 프로토타입 체인
  - 상속과 프로퍼티 검색을 위한 메커니즘
 
 
 <BR/>
+
 # 19.8 오버라이딩과 프로퍼티 섀도잉
  - 오버라이딩: 상위 클래스가 가지고 있는 메서드를 하위 클래스가 재정의하여 사용하는 방식
  - 프로퍼티 섀도잉: 오버라이딩(상속 관계)에 의해 상위 클래스의 프로퍼티가 가려지는 현상
@@ -169,6 +171,7 @@ me.sayHello(); // Hey! My name is Lee
 ![image](https://user-images.githubusercontent.com/63498876/221403637-9b85889c-3e67-44d0-ae6c-18d916ed7d10.png)
 
 <BR/>
+
 # 19.9 프로토타입의 교체
 ```javascript
 const Person = (function () {
@@ -196,11 +199,13 @@ const me = new Person("Lee");
 따라서 프로토타입은 직접 교체하지 않는 것이 좋다.
 
 <BR/>
+
 # 19.10 instanceof 연산자
 ### **객체 instanceof 생성자 함수**
 -> 객체의 프로토타입 체인에 생성자 함수 prototype에 바인딩된 객체가 있어야 true
 
 <BR/>
+
 # 19.11 직접 상속
 ## 19.11.1 Object.create에 의한 직접 상속
  - Object.create(): 상속 관계를 만들기 위해 사용되는 경우가 많음
@@ -242,6 +247,7 @@ console.log(Object.getPrototypeOf(obj) === myProto); // true
 ```
 
 <BR/>
+
 # 19.12 정적 프로퍼티/메서드
  : 정적 프로퍼티/메서드는 생성자 함수가 생성한 인스턴스로 참조/호출 할 수 없다.
 **만약 인스턴스에서 정적 프로퍼티/메서드를 사용하려면 프로토타입 객체에 프로퍼티/메서드를 생성해야한다.**
