@@ -81,6 +81,7 @@ console.log(circle2.getArea()); // 314.1592653589793
 ![image](https://user-images.githubusercontent.com/63498876/221401864-0be8438a-222d-41dc-9227-b4a41b195d0f.png)
 
 <BR/>
+
 # 19.3 프로토타입 객체
 
 
