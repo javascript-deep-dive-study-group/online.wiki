@@ -40,8 +40,7 @@ console.log(circle2.getArea()); // 314.1592653589793
 function Circle(radius) {
     this.radius = radius;
     this.getArea = function () {
-        // Math.PI는 원주율을 나타내는 상수다.
-        return Math.PI * this.radius ** 2;
+        return 3.14 * this.radius ** 2;
     };
 }
 
@@ -61,7 +60,7 @@ function Circle(radius) {
 
 // 프로토타입 객체에 메서드 생성
 Circle.prototype.getArea = function () {
-    return Math.PI * this.radius ** 2;
+    return 3.14 * this.radius ** 2;
 };
 
 // 인스턴스 생성
