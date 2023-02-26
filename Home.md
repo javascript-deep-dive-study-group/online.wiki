@@ -13,6 +13,5 @@
 # 2주차
 - [19장 프로토타입 @김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-jeongsik)
 - [21장: 빌트인 객체 @김용기](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-yongki)
-- [@이숙경](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-sukkyeong)
 - [16장: 프로퍼티 어트리뷰트@조중우](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-jwcho)
 - [24장: 클로저 @김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week02-yoochul)
