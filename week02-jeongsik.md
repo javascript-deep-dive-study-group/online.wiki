@@ -105,6 +105,14 @@ console.log(me.constructor === Person); // true
 
 <BR/>
 
+window 객체의 상위 클래스 (심심해서 재미로..)
+```javascript
+window.__proto__.__proto__.__proto__.__proto__;
+// {constructor: ƒ, **defineGetter**: ƒ, **defineSetter**: ƒ, hasOwnProperty: ƒ, **lookupGetter**: ƒ, …}
+```
+
+<BR/>
+
 
 # 19.6 객체 생성 방식과 프로토타입의 결정
 ```javascript
