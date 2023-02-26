@@ -74,8 +74,10 @@ console.log(circle2.getArea()); // 314.1592653589793
 
  - **자바스크립트는 프로토타입을 기반으로 상속을 구현한다.**
 
+// 생성자 함수만 사용 시
 ![image](https://user-images.githubusercontent.com/63498876/221401921-68b7206c-548a-49c2-9d22-5d8296207d40.png)
 
+// 프로토타입 객체 활용 시
 ![image](https://user-images.githubusercontent.com/63498876/221401864-0be8438a-222d-41dc-9227-b4a41b195d0f.png)
 
 
@@ -97,7 +99,7 @@ console.log(me.constructor === Person); // true
 ![image](https://user-images.githubusercontent.com/63498876/221402835-4612648a-90a6-4596-bcdf-684b4c03e2be.png)
 
 ```
-
+<BR/>
 
 
 # 19.6 객체 생성 방식과 프로토타입의 결정
