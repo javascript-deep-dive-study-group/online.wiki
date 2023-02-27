@@ -21,4 +21,4 @@
 - [@이숙경](https://github.com/javascript-deep-dive-study-group/online/wiki/week03-sukkyeong)
 - [@조중우](https://github.com/javascript-deep-dive-study-group/online/wiki/week03-jwcho)
 - [25장: 클래스 @김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week03-yoochul)
-- [@김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week03-jeongsik)
+- [26장: ES6 함수의 추가 기능 @김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week03-jeongsik)
