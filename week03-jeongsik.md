@@ -224,7 +224,7 @@ console.log(prefixer.add(['transition', 'user-select']));
 <BR/><BR/>
 # 26.4 Rest 파라미터
  - 가변 인자 함수 사용시 사용
- - 인자를 배열로 쉽게 활용 (ES5에서는 arguments를 유사 배열객체를 배열로 변환하는 번거로움 있었음)
+ - 인자를 배열로 쉽게 활용 (ES5에서는 유사 배열객체인 arguments를 배열로 변환해야하는 번거로움 있었음)
 
 ## 사용 예시
 
