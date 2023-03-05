@@ -61,6 +61,7 @@ obj.bar.hasOwnProperty('prototype'); // -> true
 ```
 
 <BR/>
+
 ## 메서드의 super 참조
 ES6 메서드는 자신을 바인딩한 객체를 가리키는 내부 슬롯 `[[HomeObject]]`를 갖는다. 이를 통해 super 참조를 한다. <BR/>
  - super 호출: 수퍼클래스의 construcutor 호출
@@ -171,6 +172,7 @@ add(arr) {
 <BR/>
 
 **2. Array.prototype.map 메서드의 두 번째 인수 활용 (두 번째 인수는 this로 사용할 객체로 전달됨)**
+
 ```javascript
 add(arr) {
   return arr.map(function (item) {
