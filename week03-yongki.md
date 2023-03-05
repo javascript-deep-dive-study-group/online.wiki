@@ -19,13 +19,14 @@
   이를 마치면 다시 이전 실행 과정으로 복귀합니다.
 ```
 
-코드 평가와 실행과정을 별도의 슬라이드로 확인해보겠습니다.
+### 코드 평가와 실행과정을 별도의 슬라이드로 확인해보겠습니다.
 > [_발표자료 확인하러가기_](https://slides.com/yongki150/deck-bab490)
 
-## 렉시컬 환경
+특이사항을 파악해보면,
 
-> 환경 레코드는 소스코드의 타입에 따라 관리하는 내용에 차이가 있다.
-> 
-> 변수 호이스팅과 함수 호이스팅 차이는 함수는 함수 선언문 이전에 호출할 수 있다.
-> 
-> thisValue는 함수를 호출한 곳, 상위 스코프는 함수를 정의한 곳으로 찾는다.
+1. Environment Record는 소스코드의 타입에 따라 차이가 있습니다. 
+```
+예로, Object와 Block Environment Record는 Environment Record와 Declarative Environment Record 요소가 분리되어 있는데.
+Function Environment Record는 같이 존재합니다.
+```
+2. 함수 호이스팅이 일어나는 함수 선언문은 코드 평가때 호출할 수 있습니다.
