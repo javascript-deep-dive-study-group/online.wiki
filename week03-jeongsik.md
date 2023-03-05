@@ -230,12 +230,11 @@ console.log(prefixer.add(['transition', 'user-select']));
 
 ```javascript
 function foo(...rest) {
-  // 매개변수 rest는 인수들의 목록을 배열로 전달받는 Rest 파라미터다.
   console.log(rest); // [ 1, 2, 3, 4, 5 ]
 }
 
 foo(1, 2, 3, 4, 5);
-```
+
 
 function bar(param1, param2, ...rest) {
   console.log(param1); // 1
@@ -253,15 +252,15 @@ function foo(...rest, param1, param2) { }
 
 foo(1, 2, 3, 4, 5);
 // SyntaxError: Rest parameter must be last formal parameter
-```
 
-```javascript
 function foo(...rest1, ...rest2) { }
 
 foo(1, 2, 3, 4, 5);
 // SyntaxError: Rest parameter must be last formal parameter
 ```
+
 <BR/><BR/>
+
 # 26.5 매개변수 기본값
  - 방어코드를 위해 사용
 
