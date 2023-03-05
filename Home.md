@@ -19,6 +19,5 @@
 # 3주차
 - [23장: 실행 컨텍스트 @김용기](https://github.com/javascript-deep-dive-study-group/online/wiki/week03-yongki)
 - [@이숙경](https://github.com/javascript-deep-dive-study-group/online/wiki/week03-sukkyeong)
-- [@조중우](https://github.com/javascript-deep-dive-study-group/online/wiki/week03-jwcho)
 - [25장: 클래스 @김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week03-yoochul)
 - [26장: ES6 함수의 추가 기능 @김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week03-jeongsik)
