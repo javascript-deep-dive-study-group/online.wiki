@@ -1,5 +1,5 @@
 # ECMAScript
-- ECMAScript : Ecma International이 ECMA-262 기술 규격에 따라 정의하고 있는 표준화된 스크립트 프로그래밍 언어. (자바스크립트, 액션스크립트, J스크립트)
+: Ecma International이 ECMA-262 기술 규격에 따라 정의하고 있는 표준화된 스크립트 프로그래밍 언어. (포함하는 언어: 자바스크립트, 액션스크립트, J스크립트 등)
 
 역사
 1. 1996.03 넷스케이프에서 넷스케이프 네비게이터 2.0 출시 (비표준 자바스크립트 지원)
@@ -10,5 +10,10 @@
 <img width="685" alt="image" src="https://user-images.githubusercontent.com/63498876/222948571-cbf65dd4-ec3f-448e-84cf-07f652f885f8.png">
 **ES5(2009), ES6(2015)** <BR/>
 
+# ES5(2009) vs ES6(2015)
 
-
+# 26-1
+# 26-2
+# 26-3
+# 26-4
+# 26-5
