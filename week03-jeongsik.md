@@ -169,6 +169,7 @@ add(arr) {
 ```
 
 <BR/>
+
 **2. Array.prototype.map 메서드의 두 번째 인수 활용 (두 번째 인수는 this로 사용할 객체로 전달됨)**
 ```javascript
 add(arr) {
@@ -179,6 +180,7 @@ add(arr) {
 ```
 
 <BR/>
+
 **3. Function.prototype.bind 메서드 사용해서 this 바인딩**
 ```javascript
 add(arr) {
@@ -189,6 +191,7 @@ add(arr) {
 ```
 
 <BR/>
+
 **4. 화살표 함수 사용**
 화살표 함수의 thi는 콜백함수의 상위 스코프의 this를 참조함. (lexical this)
 즉 여기서는 콜백함수의 상위스코프인 add 메서드가 참조하는 this인 prefixer 인스턴스를 참조한다.
