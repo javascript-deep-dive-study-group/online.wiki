@@ -28,14 +28,13 @@
    - 메서드(ES6 이후)
    - 화살표 함수(ES6 이후)
 
-![image](https://user-images.githubusercontent.com/63498876/222950104-07887c24-e13d-4516-8410-f2427ac948ca.png)
-
+![image](https://user-images.githubusercontent.com/63498876/222956044-ecd66631-0bf5-44b8-804f-a34f50e24265.png)
 
 ![image](https://user-images.githubusercontent.com/63498876/222950181-2f53fe6b-3926-4e5d-8d60-fa47fbf9c00c.png)
 
 <BR/><BR/>
 # 26.2 메서드
-일반적으로 메서드는 객체의 프로퍼티에서 사용된 함수를 의미하는 용어로 사용된다.
+일반적으로 메서드는 객체의 프로퍼티에서 사용된 함수를 의미하는 용어로 사용된다.<BR/>
 하지만 **자바스크립트에서는 메서드 축약 표현으로 정의된 함수만을 의미**한다.
 
 ```javascript
@@ -60,8 +59,9 @@ new obj.bar(); // -> bar {}
 obj.foo.hasOwnProperty('prototype'); // -> false
 obj.bar.hasOwnProperty('prototype'); // -> true
 ```
+<BR/>
 ## 메서드의 super 참조
-ES6 메서드는 자신을 바인딩한 객체를 가리키는 내부 슬롯 [[HomeObject]]를 갖는다. 이를 통해 super 참조를 한다.
+ES6 메서드는 자신을 바인딩한 객체를 가리키는 내부 슬롯 \[\[HomeObject\]\]를 갖는다. 이를 통해 super 참조를 한다.
  - super 호출: 수퍼클래스의 construcutor 호출
  - super 참조: 서브클래스 메서드 내에서 super 참조시 수퍼클래스의 메서드 호출
 super 호출, 참조
