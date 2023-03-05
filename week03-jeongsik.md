@@ -60,15 +60,11 @@ obj.foo.hasOwnProperty('prototype'); // -> false
 obj.bar.hasOwnProperty('prototype'); // -> true
 ```
 
-`\\[[HomeObject]]`
-`\[[HomeObject]]`
-`[[HomeObject]]`
 <BR/>
 ## 메서드의 super 참조
-ES6 메서드는 자신을 바인딩한 객체를 가리키는 내부 슬롯 `[[HomeObject]]`를 갖는다. 이를 통해 super 참조를 한다.
+ES6 메서드는 자신을 바인딩한 객체를 가리키는 내부 슬롯 `[[HomeObject]]`를 갖는다. 이를 통해 super 참조를 한다. <BR/>
  - super 호출: 수퍼클래스의 construcutor 호출
  - super 참조: 서브클래스 메서드 내에서 super 참조시 수퍼클래스의 메서드 호출
-super 호출, 참조
 
 
 ```javascript
@@ -83,8 +79,6 @@ const derived = {
   __proto__: base,
 
   // ES6 메서드다. ([[HomeObject]]를 갖는다)
-  // sayHi의 [[HomeObject]]는 sayHi가 바인딩된 객체인 derived를 가리키고
-  // super는 sayHi의 [[HomeObject]]의 프로토타입인 base를 가리킨다.
   sayHi() {
     return `${super.sayHi()}. how are you doing?`;
   }
@@ -96,15 +90,14 @@ console.log(derived.sayHi()); // Hi! Lee. how are you doing?
 ```javascript
 const derived = {
   __proto__: base,
-  // sayHi는 ES6 메서드가 아니다.
-  // 따라서 sayHi는 [[HomeObject]]를 갖지 않으므로 super 키워드를 사용할 수 없다.
+  // 일반 함수 ([[HomeObject]]를 갖지 않는다.)
   sayHi: function () {
     // SyntaxError: 'super' keyword unexpected here
     return `${super.sayHi()}. how are you doing?`;
   }
 };
 ```
-
+<BR/><BR/>
 # 26.3 화살표 함수
  - 축약 표현 (가독성)
  - 가볍다 (non-constructor, prototype 없음 등)
@@ -125,7 +118,7 @@ const derived = {
 });
 ```
 
-
+<BR/>
 ## 일반 함수 vs 화살표 함수
 ```javascript
 // 1. 생성자 함수 없음
@@ -139,10 +132,10 @@ Foo.hasOwnProperty('prototype'); // -> false
 // 3. 화살표함수는 함수 자체의 this, arguments, super, new.target 바인딩을 갖지 않음
 -> 화살표 함수가 아닌 상위 스코프의 this, arguments, super, new.target 바인딩 참조함
 ```
-
+<BR/>
 ## this
 
-### 일반 함수인 콜백 함수
+### 일반 함수인 콜백 함수 내 this
 
 ```javascript
 class Prefixer {
@@ -151,10 +144,8 @@ class Prefixer {
   }
 
   add(arr) {
-    // add 메서드는 인수로 전달된 배열 arr을 순회하며 배열의 모든 요소에 prefix를 추가한다.
-    // ①
     return arr.map(function (item) {
-      return this.prefix + item; // ②
+      return this.prefix + item;
       // -> TypeError: Cannot read property 'prefix' of undefined
     });
   }
@@ -164,8 +155,9 @@ const prefixer = new Prefixer('-webkit-');
 console.log(prefixer.add(['transition', 'user-select']));
 ```
 
+<BR/>
 ### this 사용하는 방법
-## 1. 변수 사용
+**1. 변수 사용**
 ```javascript
 add(arr) {
   const that = this;
@@ -175,7 +167,7 @@ add(arr) {
 }
 ```
 
-## 2. Array.prototype.map 메서드의 두 번째 인수 활용 (두 번째 인수는 this로 사용할 객체로 전달됨)
+**2. Array.prototype.map 메서드의 두 번째 인수 활용 (두 번째 인수는 this로 사용할 객체로 전달됨)**
 ```javascript
 add(arr) {
   return arr.map(function (item) {
@@ -184,7 +176,7 @@ add(arr) {
 }
 ```
 
-## 3. Function.prototype.bind 메서드 사용해서 this 바인딩
+**3. Function.prototype.bind 메서드 사용해서 this 바인딩**
 ```javascript
 add(arr) {
   return arr.map(function (item) {
@@ -193,7 +185,7 @@ add(arr) {
 }
 ```
 
-## 4. 화살표 함수 사용
+**4. 화살표 함수 사용**
 화살표 함수의 thi는 콜백함수의 상위 스코프의 this를 참조함. (lexical this)
 즉 여기서는 콜백함수의 상위스코프인 add 메서드가 참조하는 this인 prefixer 인스턴스를 참조한다.
 ```javascript
