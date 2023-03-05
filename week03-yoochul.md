@@ -72,7 +72,8 @@ console.log(me.constructor == Person) // true
 - 서브클래스에서 constructor를 정의하지 않아도, 자동 생성된다.
 - 서브클래스 정적 메서드에서는 부모 정적 메서드만 호출 가능하다.
 - 축약표현으로 정의된 함수만이 \[\[HomeObject\]\]를 갖는다.
-- 항상 먼저 super 호출 필요하다.
+  - 부모 객체 찾아가기 위한 속성
+- constructor에서는 항상 먼저 super 호출 필요하다.
 - super 로 부모 호출시 부모 생성자에서 this는 생성하려는 자식 인스턴스가 된다.
 - 빌트인 생성자 함수 (Array 등) 확장도 가능하다. 
 
