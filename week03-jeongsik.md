@@ -64,7 +64,7 @@ obj.bar.hasOwnProperty('prototype'); // -> true
 ## 메서드의 super 참조
 ES6 메서드는 자신을 바인딩한 객체를 가리키는 내부 슬롯 `[[HomeObject]]`를 갖는다. 이를 통해 super 참조를 한다. <BR/>
  - super 호출: 수퍼클래스의 construcutor 호출
- - super 참조: 서브클래스 메서드 내에서 super 참조시 수퍼클래스의 메서드 호출
+ - super 참조: 서브클래스 메서드 내에서 super 참조시 수퍼클래스(부모 객체)의 메서드 호출
 
 
 ```javascript
