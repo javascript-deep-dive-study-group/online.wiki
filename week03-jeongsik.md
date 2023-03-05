@@ -120,7 +120,9 @@ const derived = {
 ```
 
 <BR/>
+
 ## 일반 함수 vs 화살표 함수
+
 ```javascript
 // 1. 생성자 함수 없음
 const Foo = () => {};
@@ -160,6 +162,7 @@ console.log(prefixer.add(['transition', 'user-select']));
 ### this 사용하는 방법
 
 **1. 변수 사용**
+
 ```javascript
 add(arr) {
   const that = this;
@@ -184,6 +187,7 @@ add(arr) {
 <BR/>
 
 **3. Function.prototype.bind 메서드 사용해서 this 바인딩**
+
 ```javascript
 add(arr) {
   return arr.map(function (item) {
@@ -197,6 +201,7 @@ add(arr) {
 **4. 화살표 함수 사용**
 화살표 함수의 thi는 콜백함수의 상위 스코프의 this를 참조함. (lexical this)
 즉 여기서는 콜백함수의 상위스코프인 add 메서드가 참조하는 this인 prefixer 인스턴스를 참조한다.
+
 ```javascript
 class Prefixer {
   constructor(prefix) {
@@ -219,6 +224,7 @@ console.log(prefixer.add(['transition', 'user-select']));
  - 인자를 배열로 쉽게 활용 (ES5에서는 arguments를 유사 배열객체를 배열로 변환하는 번거로움 있었음)
 
 ## 사용 예시
+
 ```javascript
 function foo(...rest) {
   // 매개변수 rest는 인수들의 목록을 배열로 전달받는 Rest 파라미터다.
@@ -238,6 +244,7 @@ bar(1, 2, 3, 4, 5);
 ```
 
 ## 유의할 점
+
 ```javascript
 function foo(...rest, param1, param2) { }
 
@@ -256,6 +263,7 @@ foo(1, 2, 3, 4, 5);
 <BR/><BR/>
 # 26.5 매개변수 기본값
  - 방어코드를 위해 사용
+
 ```javascript
 function sum(x = 0, y = 0) {
   return x + y;
