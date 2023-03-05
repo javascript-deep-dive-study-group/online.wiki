@@ -2,6 +2,7 @@
 **: Ecma International이 ECMA-262 기술 규격에 따라 정의하고 있는 표준화된 스크립트 프로그래밍 언어. (포함하는 언어: 자바스크립트, 액션스크립트, J스크립트 등)**
 
 <BR/>
+
 ### 역사
 1. 1996.03 넷스케이프에서 넷스케이프 네비게이터 2.0 출시 (비표준 자바스크립트 지원)
 2. 1996.08 MS에서 J 스크립트(자바스크립트와 적당히 호환)가 포함된 인터넷 익스플로러 3.0 출시
@@ -136,6 +137,7 @@ Foo.hasOwnProperty('prototype'); // -> false
 -> 화살표 함수가 아닌 상위 스코프의 this, arguments, super, new.target 바인딩 참조함
 ```
 <BR/>
+
 ## this
 
 ### 일반 함수인 콜백 함수 내 this
@@ -159,6 +161,7 @@ console.log(prefixer.add(['transition', 'user-select']));
 ```
 
 <BR/>
+
 ### this 사용하는 방법
 
 **1. 변수 사용**
