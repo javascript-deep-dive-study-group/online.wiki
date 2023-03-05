@@ -67,7 +67,7 @@ console.log(me.constructor == Person) // true
 ## 사례 2: 상속 
 
 - extend, super 키워드는 상속 관계 구현을 더 간결명료하고 코드 재사용 관점에서 유용.
-  - super 로 부모것 호출 가능
+  - super를 참조하면 수퍼 클래스의 메서드를 호출할 수 있다
   - 생성자함수는 extends와 super 키워드를 지원하지 않음
 - 클래스 뿐만 아니라, 생성자 함수도 상속 가능하다.
 - 서브클래스에서 constructor를 정의하지 않아도, 자동 생성된다.
