@@ -9,7 +9,7 @@
 4. 1997.06 ECMA-262 초판 채택
 
 <img width="685" alt="image" src="https://user-images.githubusercontent.com/63498876/222948571-cbf65dd4-ec3f-448e-84cf-07f652f885f8.png">
-<BR/>
+<BR/><BR/>
 
 # ES5(2009) vs ES6(2015)
  - 템플릿 리터럴 (백틱 사용)
