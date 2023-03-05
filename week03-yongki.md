@@ -19,14 +19,5 @@
   이를 마치면 다시 이전 실행 과정으로 복귀합니다.
 ```
 
-### 코드 평가와 실행과정을 별도의 슬라이드로 확인해보겠습니다.
+코드 평가와 실행과정을 별도의 슬라이드로 확인해보겠습니다.
 > [_발표자료 확인하러가기_](https://slides.com/yongki150/deck-bab490)
-
-특이사항을 파악해보면,
-
-1. Environment Record는 소스코드의 타입에 따라 차이가 있습니다. 
-```
-예로, Object와 Block Environment Record는 Environment Record와 Declarative Environment Record 요소가 분리되어 있는데.
-Function Environment Record는 같이 존재합니다.
-```
-2. 함수 호이스팅이 일어나는 함수 선언문은 코드 평가때 호출할 수 있습니다.
