@@ -19,20 +19,21 @@
  - 모듈 (import, export)
  - 클래스
 
+<BR/><BR/>
 # 26.1 함수의 구분 
 
-## ES5: 모든 함수 = constructor 함수 => 프로토타입 객체 생성
-## ES6: 기능 별로 함수 구분
- - 일반 함수(ES6 이전)
- - 메서드(ES6 이후)
- - 화살표 함수(ES6 이후)
+ - ES5: 모든 함수 = constructor 함수 => 프로토타입 객체 생성
+ - ES6: 기능 별로 함수 구분
+   - 일반 함수(ES6 이전)
+   - 메서드(ES6 이후)
+   - 화살표 함수(ES6 이후)
 
 ![image](https://user-images.githubusercontent.com/63498876/222950104-07887c24-e13d-4516-8410-f2427ac948ca.png)
 
 
 ![image](https://user-images.githubusercontent.com/63498876/222950181-2f53fe6b-3926-4e5d-8d60-fa47fbf9c00c.png)
 
-
+<BR/><BR/>
 # 26.2 메서드
 일반적으로 메서드는 객체의 프로퍼티에서 사용된 함수를 의미하는 용어로 사용된다.
 하지만 **자바스크립트에서는 메서드 축약 표현으로 정의된 함수만을 의미**한다.
@@ -207,7 +208,7 @@ console.log(prefixer.add(['transition', 'user-select']));
 // ['-webkit-transition', '-webkit-user-select']
 ```
 
-
+<BR/><BR/>
 # 26.4 Rest 파라미터
  - 가변 인자 함수 사용시 사용
  - 인자를 배열로 쉽게 활용 (ES5에서는 arguments를 유사 배열객체를 배열로 변환하는 번거로움 있었음)
@@ -247,7 +248,7 @@ function foo(...rest1, ...rest2) { }
 foo(1, 2, 3, 4, 5);
 // SyntaxError: Rest parameter must be last formal parameter
 ```
-
+<BR/><BR/>
 # 26.5 매개변수 기본값
  - 방어코드를 위해 사용
 ```javascript
