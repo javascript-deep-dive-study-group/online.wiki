@@ -199,9 +199,9 @@ add(arr) {
 
 <BR/>
 
-**4. 화살표 함수 사용**
-화살표 함수의 thi는 콜백함수의 상위 스코프의 this를 참조함. (lexical this)
-즉 여기서는 콜백함수의 상위스코프인 add 메서드가 참조하는 this인 prefixer 인스턴스를 참조한다.
+**4. 화살표 함수 사용** <BR/>
+화살표 함수의 thi는 콜백함수의 상위 스코프의 this를 참조함. (lexical this) <BR/>
+아래 예제의 콜백함수 내 this는 add 메서드(상위스코프)가 참조하는 this인 prefixer 인스턴스를 참조한다.
 
 ```javascript
 class Prefixer {
