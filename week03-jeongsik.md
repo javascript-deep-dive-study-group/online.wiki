@@ -29,7 +29,7 @@
 
 ![image](https://user-images.githubusercontent.com/63498876/222956044-ecd66631-0bf5-44b8-804f-a34f50e24265.png)
 
-![image](https://user-images.githubusercontent.com/63498876/222950181-2f53fe6b-3926-4e5d-8d60-fa47fbf9c00c.png)
+![image](https://user-images.githubusercontent.com/63498876/222957492-e5d21932-0ef2-4379-8519-cf78b325914f.png)
 
 <BR/><BR/>
 # 26.2 메서드
