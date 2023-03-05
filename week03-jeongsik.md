@@ -59,6 +59,17 @@ new obj.bar(); // -> bar {}
 obj.foo.hasOwnProperty('prototype'); // -> false
 obj.bar.hasOwnProperty('prototype'); // -> true
 ```
+
+`\\[[HomeObject]]`
+\\[[HomeObject]]
+`//[[HomeObject]]`
+//[[HomeObject]]
+
+`\[[HomeObject]]`
+\[[HomeObject]]
+`/[[HomeObject]]`
+/[[HomeObject]]
+
 <BR/>
 ## 메서드의 super 참조
 ES6 메서드는 자신을 바인딩한 객체를 가리키는 내부 슬롯 `\\[[HomeObject]]`를 갖는다. 이를 통해 super 참조를 한다.
