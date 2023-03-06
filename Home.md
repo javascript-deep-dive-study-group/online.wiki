@@ -24,4 +24,4 @@
 # 4주차
 - [@김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week04-yoochul)
 - [@김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week04-jeongsik)
-- [@김용기](https://github.com/javascript-deep-dive-study-group/online/wiki/week04-yongki)
+- [17장: 생성자 함수에 의한 객체 생성 @김용기](https://github.com/javascript-deep-dive-study-group/online/wiki/week04-yongki)
