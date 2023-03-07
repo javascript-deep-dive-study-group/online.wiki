@@ -22,7 +22,8 @@
 - [26장: ES6 함수의 추가 기능 @김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week03-jeongsik)
 
 # 4주차
-- [@김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week04-yoochul)
+- [27장: 배열 @김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week04-yoochul1)
+- [37장: Set과 Map @김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week04-yoochul2)
 - [18장 함수와 일급 객체 @김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week04-jeongsik1)
 - [13장 스코프 @김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week04-jeongsik2)
 - [17장: 생성자 함수에 의한 객체 생성 @김용기](https://github.com/javascript-deep-dive-study-group/online/wiki/week04-yongki)
