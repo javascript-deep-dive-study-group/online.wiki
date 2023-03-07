@@ -24,7 +24,7 @@ function Circle(radius) {
 new 연산자와 함께 함수를 호출하는 경우, 생성자 함수로 동작합니다.
 
 ```js
-const circle = new Circle(5); // 함수 객체의 [[Construct]] 내부 메서드 호출
+const circle = new Circle(5); // 함수의 [[Construct]] 내부 메서드 호출
 
 console.log(circle); // Circle {radius: 5, getDiameter: ƒ}
 ```
@@ -32,7 +32,7 @@ console.log(circle); // Circle {radius: 5, getDiameter: ƒ}
 반대로, new 연산자 없이 함수를 호출하는 경우, 일반 함수로 동작합니다.
 
 ```js
-const circle = Circle(5); // 함수 객체의 [[Call]] 내부 메서드 호출
+const circle = Circle(5); // 함수의 [[Call]] 내부 메서드 호출
 
 console.log(circle); // undefined
 ```
@@ -53,13 +53,10 @@ function Circle(radius) {
     return 2 * this.radius;
   };
 }
-```
 
-의문점은 프로토타입 주제때 생성자 함수와 프로토타입은 구분 지어둔 개념으로 이해했었습니다.
-
+const circle = Circle(5);
 ```
-...
-```
+재귀 호출을 하는데, 다이어그램으로 확인해보자.
 
 추가로, 빌트인 객체(Object, Array 등)는 new 연산자 여부 상관 없이, 생성자 함수로 동작합니다.
 
