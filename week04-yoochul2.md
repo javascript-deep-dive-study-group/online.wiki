@@ -86,7 +86,7 @@ console.log(a, rest); // 1, [2, 3]
 
 ### Symbol
 
-- 내장 심볼의 가장 대표적인 예시가 바로 **Symbol.iterator**이다. JavaScript 엔진은 이 심볼을 키로 갖는 메소드가 정의된 객체를 iterable 객체로 인식한다. iterable 객체로 인식되는 객체들만 for ... of 문법 등을 이용한 반복이 가능하다. Symbol.iterator를 키로 갖는 메소드를 정의해둔 내장 iterable 객체들의 예시로는 다음과 같은 것들이 있다. ([[원문](https://it-eldorado.tistory.com/149)](https://it-eldorado.tistory.com/149))
+- 내장 심볼의 가장 대표적인 예시가 바로 **Symbol.iterator**이다. JavaScript 엔진은 이 심볼을 키로 갖는 메소드가 정의된 객체를 iterable 객체로 인식한다. iterable 객체로 인식되는 객체들만 for ... of 문법 등을 이용한 반복이 가능하다. Symbol.iterator를 키로 갖는 메소드를 정의해둔 내장 iterable 객체들의 예시로는 다음과 같은 것들이 있다. ([원문](https://it-eldorado.tistory.com/149))
 
 ```js
 Array.prototype[Symbol.iterator];
