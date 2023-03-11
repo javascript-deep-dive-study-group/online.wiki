@@ -4,6 +4,23 @@
 
 ## 배열 메서드
 
+```js
+Array.isArray
+Array.prototype.indexOf 
+Array.prototype.push
+Array.prototype.pop
+Array.prototype.unshift
+Array.prototype.shift
+Array.prototype.concat
+Array.prototype.splice
+Array.prototype.slice
+Array.prototype.join
+Array.prototype.reverse
+Array.prototype.fill
+Array.prototype.includes
+Array.prototype.flat
+```
+
 - 자바스크립트에 배열이라는 타입은 존재하지 않는다. 배열은 **객체타입**이다. 그러나...
 
   - 일반 객체보다 인덱스로 값 삽입시 성능 테스트 약 2배 정도 빠르다 ([27-11](https://github.com/wikibook/mjs/blob/master/27.md#27-11))
@@ -150,24 +167,6 @@ arr2
 ```
 
 ## 배열 고차 함수
-
-```js
-Array.isArray
-Array.prototype.indexOf 
-Array.prototype.push
-Array.prototype.pop
-Array.prototype.unshift
-Array.prototype.shift
-Array.prototype.concat
-Array.prototype.splice
-Array.prototype.slice
-Array.prototype.join
-Array.prototype.reverse
-Array.prototype.fill
-Array.prototype.includes
-Array.prototype.flat
-```
-
 
 
 - 고차함수 = 함수를 인수로 전달받거나 함수를 반환하는 함수
