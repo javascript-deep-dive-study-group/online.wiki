@@ -6,7 +6,7 @@
 
 - 자바스크립트에 배열이라는 타입은 존재하지 않는다. 배열은 **객체타입**이다. 그러나...
 
-  - 일반 객체보다 인덱스로 값 삽입시 성능 테스트 약 2배 정도 빠르다 ([[27-11](https://github.com/wikibook/mjs/blob/master/27.md#27-11)](https://github.com/wikibook/mjs/blob/master/27.md#27-11))
+  - 일반 객체보다 인덱스로 값 삽입시 성능 테스트 약 2배 정도 빠르다 ([27-11](https://github.com/wikibook/mjs/blob/master/27.md#27-11))
   - 배열 **인덱스에 정수 아닌 값을 사용할 경우**, 요소가 생성되는것이 아니라 **프로퍼티**가 생성된다. 
 
 - 자바스크립트는 `밀집 배열 (dense)`이 아닌, `희소 배열 (sparse)` 사용한다. 
@@ -30,7 +30,7 @@
     >
     > @@ 희소배열일때도 있고 일반 배열 일때도 있다는 건가!?
 
-- Accessor vs Mutator Method  ([[27-41](https://github.com/wikibook/mjs/blob/master/27.md#27-41)](https://github.com/wikibook/mjs/blob/master/27.md#27-41))
+- Accessor vs Mutator Method  ([27-41](https://github.com/wikibook/mjs/blob/master/27.md#27-41))
   - Accessor 예
     - concat 
       - 원본배열 직접변경하지않고 새로운 배열을 생성하여 반환
@@ -42,10 +42,10 @@
   - 요소를 빈공간으로 놔둘건지 아니면, 완전 지울건지에 따라
 - 배열 순회는 `for in` 보다는 `forEach` 메소드, `for 문`,` for…of` 문을 사용하자.
   - in은 객체의 반복에서 사용
-  - [[배열에 in 사용시, 성능에도 안좋음](https://stackoverflow.com/questions/500504/why-is-using-for-in-for-array-iteration-a-bad-idea)](https://stackoverflow.com/questions/500504/why-is-using-for-in-for-array-iteration-a-bad-idea) 
+  - [배열에 in 사용시, 성능에도 안좋음](https://stackoverflow.com/questions/500504/why-is-using-for-in-for-array-iteration-a-bad-idea))
 - `indexOf` 보다 ES7에서 새롭게 도입된 `includes` 메소드를 사용하면 보다 가독성이 좋다.
   - 또한, indexOf와 다르게, NaN이 포함되어 있는지 알 수 있음
-- push 대신 concat 사용 시 배열을 해체하여 처리 ([[27-59](https://github.com/wikibook/mjs/blob/master/27.md#27-59)](https://github.com/wikibook/mjs/blob/master/27.md#27-59))
+- push 대신 concat 사용 시 배열을 해체하여 처리 ([27-59](https://github.com/wikibook/mjs/blob/master/27.md#27-59))
 - push 보다는 length 프로퍼티를 사용하여 직접 요소를 추가가 더 빠르다 
 - push 메소드보다는 ES6의 spread 문법을 사용하는 편이 좋다
 -  ES6의 스프레드 문법
