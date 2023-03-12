@@ -27,3 +27,8 @@
 - [18장 함수와 일급 객체 @김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week04-jeongsik1)
 - [13장 스코프 @김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week04-jeongsik2)
 - [17장: 생성자 함수에 의한 객체 생성 @김용기](https://github.com/javascript-deep-dive-study-group/online/wiki/week04-yongki)
+
+# 5주차
+- [ @김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week05-jeongsik)
+- [ @김용기](https://github.com/javascript-deep-dive-study-group/online/wiki/week05-yongki)
+- [ @김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week05-yoochul)
