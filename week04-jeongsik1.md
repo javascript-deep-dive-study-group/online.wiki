@@ -35,6 +35,6 @@ console.log(func1.name) // multiply
 
 <BR/>
 
-p.270 <BR/>
+p270 <BR/>
 ![image](https://user-images.githubusercontent.com/63498876/224524906-aeb00e3c-0d30-4c60-bd12-a4ef485180b5.png)
 
