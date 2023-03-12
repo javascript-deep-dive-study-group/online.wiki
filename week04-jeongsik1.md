@@ -1,0 +1,39 @@
+# 일급 객체 조건
+1. 무명(익명)으로 생성할 수 있다. (즉. 런타임에 생성 가능)
+2. 변수나 데이터 구조 안에 담을 수 있다.
+3. 함수의 매개변수(parameter)로 전달할 수 있다.
+4. 반환값(return value)으로 사용할 수 있다.
+
+일반 객체 리터럴이 일급 객체인 것처럼 함수도 일급 객체이다. <BR/>
+"함수 = 일급 객체 = 객체 = 값"으로 함수를 값으로 사용할 수 있다. <BR/>
+**즉, 함수형 프로그래밍이 구현 가능해진다.**
+
+<BR/>
+
+# 함수 객체와 일반 객체의 차이점
+ : 함수 객체에는 일반 객체에는 없는 프로퍼티가 있다.
+ - 데이터 프로퍼티: arguments, caller(비표준 프로퍼티), length, name, prototype
+ - 접근자 프로퍼티: __proto__
+
+### arguments, length, name,
+
+```javascript
+const func1 = function multiply(x, y) {
+  console.log(arguments.length); // 5
+  return x * y;
+}
+console.log(func1(10, 20, 30, 40, 50)); // 20
+console.log(func1.length) // 2
+console.log(func1.name) // multiply
+```
+
+### prototype
+ : constructor 함수만이 소유하는 프로퍼티로 프로토타입 할당 시 사용하는 프로퍼티
+
+### __proto__
+ : 자신의 프로토타입으로 간접적으로 접근할 때 사용하는 접근자 프로퍼티
+
+
+
+# 함수가 일급 객체인 것의 특징
+ - 
