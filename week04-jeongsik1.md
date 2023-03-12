@@ -32,3 +32,7 @@ console.log(func1.name) // multiply
 
 ### __proto__
  : 자신의 프로토타입으로 간접적으로 접근할 때 사용하는 접근자 프로퍼티
+
+p.270
+![image](https://user-images.githubusercontent.com/63498876/224524906-aeb00e3c-0d30-4c60-bd12-a4ef485180b5.png)
+
