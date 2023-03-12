@@ -24,11 +24,10 @@ function foo (a) {
   bar(10); // ← 호출 직전
 }
 
-foo(20);
+foo(20); //42
 ```
 
-![image](https://user-images.githubusercontent.com/63498876/224523411-e7325e11-7620-4efb-8f0e-1e761c1b1124.png)
-
+![image](https://user-images.githubusercontent.com/63498876/224523730-1574925e-4ce7-4605-9746-aede0be745c9.png)
 
 # 블록 스코프 이해
 
