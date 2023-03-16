@@ -113,9 +113,9 @@ console.log(dt) // Wed Apr 19 2023 21:12:30 GMT+0900 (한국 표준시)
 
 // 1달 전 (복사)
 const dt_month_ago = new Date(dt.getTime())        
-console.log(dt)                                    // Sun Mar 19 2023 21:12:30 GMT+0900 (한국 표준시)
+console.log(dt)  // Sun Mar 19 2023 21:12:30 GMT+0900 (한국 표준시)
 dt_month_ago.setMonth(dt_month_ago.getMonth() - 1) 
-console.log(dt)                                    // Sun Feb 19 2023 21:12:30 GMT+0900 (한국 표준시)
+console.log(dt)  // Sun Feb 19 2023 21:12:30 GMT+0900 (한국 표준시)
 ```
 
 <BR/>
