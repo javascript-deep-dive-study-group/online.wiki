@@ -179,4 +179,23 @@ dt.toLocaleDateString("en", {
 // 'Thu, Mar 16, 2023, 3:30 PM'
 ```
 
+```javascript
+new Intl.DateTimeFormat("ko", { dateStyle: 'full' }).format(new Date())
+// '2023년 3월 17일 금요일'
+new Intl.DateTimeFormat("ko", { dateStyle: 'long' }).format(new Date())
+// '2023년 3월 17일'
+new Intl.DateTimeFormat("ko", { dateStyle: 'medium' }).format(new Date())
+// '2023. 3. 17.'
+new Intl.DateTimeFormat("ko", { dateStyle: 'short' }).format(new Date())
+'23. 3. 17.'
+
+new Intl.DateTimeFormat("ko", { timeStyle: 'full' }).format(new Date())
+// '오전 12시 34분 48초 한국 표준시'
+new Intl.DateTimeFormat("ko", { timeStyle: 'long' }).format(new Date())
+// '오전 12시 34분 52초 GMT+9'
+new Intl.DateTimeFormat("ko", { timeStyle: 'medium' }).format(new Date())
+// '오전 12:34:55'
+new Intl.DateTimeFormat("ko", { timeStyle: 'short' }).format(new Date())
+// '오전 12:34'
+```
 
