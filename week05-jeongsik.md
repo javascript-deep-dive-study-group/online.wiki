@@ -121,10 +121,32 @@ console.log(dt)  // Sun Feb 19 2023 21:12:30 GMT+0900 (한국 표준시)
 <BR/>
 
 # INTL
- : Intl 객체(생성자 함수)는 각 언어에 맞는 문자비교, 숫자, 시간, 날짜비교를 제공하는, ECMAScript 국제화 API를 위한 이름공간임. <BR/>
-  나라별로 다른 포맷팅을 설정하는데 유용함.
+ : Intl 객체는 각 언어에 맞는 문자비교, 숫자, 시간, 날짜비교를 제공하는, ECMAScript 국제화 API를 위한 네임스페이스입니다. <BR/>
+  나라별로 다른 포맷팅을 설정하는데 유용합니다.
 
 https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Intl
+
+
+```javascript
+new Intl.DateTimeFormat("ko", { dateStyle: 'full' }).format(new Date())
+// '2023년 3월 17일 금요일'
+new Intl.DateTimeFormat("ko", { dateStyle: 'long' }).format(new Date())
+// '2023년 3월 17일'
+new Intl.DateTimeFormat("ko", { dateStyle: 'medium' }).format(new Date())
+// '2023. 3. 17.'
+new Intl.DateTimeFormat("ko", { dateStyle: 'short' }).format(new Date())
+'23. 3. 17.'
+
+new Intl.DateTimeFormat("ko", { timeStyle: 'full' }).format(new Date())
+// '오전 12시 34분 48초 한국 표준시'
+new Intl.DateTimeFormat("ko", { timeStyle: 'long' }).format(new Date())
+// '오전 12시 34분 52초 GMT+9'
+new Intl.DateTimeFormat("ko", { timeStyle: 'medium' }).format(new Date())
+// '오전 12:34:55'
+new Intl.DateTimeFormat("ko", { timeStyle: 'short' }).format(new Date())
+// '오전 12:34'
+```
+
 
 ```javascript
 const formatter = new Intl.RelativeTimeFormat("ko", {
@@ -179,23 +201,4 @@ dt.toLocaleDateString("en", {
 // 'Thu, Mar 16, 2023, 3:30 PM'
 ```
 
-```javascript
-new Intl.DateTimeFormat("ko", { dateStyle: 'full' }).format(new Date())
-// '2023년 3월 17일 금요일'
-new Intl.DateTimeFormat("ko", { dateStyle: 'long' }).format(new Date())
-// '2023년 3월 17일'
-new Intl.DateTimeFormat("ko", { dateStyle: 'medium' }).format(new Date())
-// '2023. 3. 17.'
-new Intl.DateTimeFormat("ko", { dateStyle: 'short' }).format(new Date())
-'23. 3. 17.'
-
-new Intl.DateTimeFormat("ko", { timeStyle: 'full' }).format(new Date())
-// '오전 12시 34분 48초 한국 표준시'
-new Intl.DateTimeFormat("ko", { timeStyle: 'long' }).format(new Date())
-// '오전 12시 34분 52초 GMT+9'
-new Intl.DateTimeFormat("ko", { timeStyle: 'medium' }).format(new Date())
-// '오전 12:34:55'
-new Intl.DateTimeFormat("ko", { timeStyle: 'short' }).format(new Date())
-// '오전 12:34'
-```
 
