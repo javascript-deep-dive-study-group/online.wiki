@@ -136,12 +136,12 @@ formatter.format(-2, "day"); // 그저께
 ```
 
 ```javascript
-const date = new Date(2019, 10, 12);
+const dt = new Date(2019, 10, 12);
 
-date.toString()                             // 'Tue Nov 12 2019 00:00:00 GMT+0900 (한국 표준시)'
+dt.toString()                               // 'Tue Nov 12 2019 00:00:00 GMT+0900 (한국 표준시)'
 new Intl.DateTimeFormat("ko").format(date); // '2019. 11. 12.'
-date.toLocaleDateString("ko");              // '2019. 11. 12.'
-date.toLocaleDateString("ko", {
+dt.toLocaleDateString("ko");                // '2019. 11. 12.'
+dt.toLocaleDateString("ko", {
     dateStyle: "full",
 });                                         // '2019년 11월 12일 화요일'
 ```
