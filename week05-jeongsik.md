@@ -1,9 +1,28 @@
-# Date 생성자 함수
+# Date 생성자 함수 & Date 객체
  - Date 생성자 함수를 사용해서 date 객체를 만들 수 있다. <BR/>
  - Date 객체는 내부적으로 날짜와 시간을 나타내는 정수값을 갖는다. p566
    -> 이건 틀린 표현아닌가? Date 객체 내부에는 타임스탬프 값이 있지 정수값은 없다.
       정수값은 프로토타입 메서드를 사용해서 변환해야한다.
+
 ```javascript
+const dt = new Date() // Thu Mar 16 2023 22:20:11 GMT+0900 (한국 표준시) (Date 객체)
+typeof dt // object
+
+// 객체이기 때문에 프로퍼티를 추가할 수도 있다.
+dt.aa = '123'
+console.dir(dt)
+
+// 정수값으로 변환
+dt.getTime() // 1678970570197
+```
+
+# UTC vs KST
+ - UTC(협정 세계시 Coordinated Universal Time): 국제 표준시, GMT와 혼용으로 사용
+ - KST(한국 표준시 Korea Standard Time): UTC에서 9시간을 더한 시간
+
+UTC와 KST가 제대로 적용하지 않으면 괴로워진다!!
+```javascript
+
 
 
 ```javascript
