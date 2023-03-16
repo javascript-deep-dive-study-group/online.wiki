@@ -96,6 +96,7 @@ date.toLocaleDateString("ko")                       // '2023. 3. 19.'
 
 ```
 
+<BR/>
 
 # Date 계산
 ### 1달 전 구하기
@@ -119,7 +120,7 @@ console.log(dt)                                    // Sun Feb 19 2023 21:12:30 G
 
 <BR/>
 
-# INTL 
+# INTL
  : Intl 객체(생성자 함수)는 각 언어에 맞는 문자비교, 숫자, 시간, 날짜비교를 제공하는, ECMAScript 국제화 API를 위한 이름공간임. <BR/>
   나라별로 다른 포맷팅을 설정하는데 유용함.
 
@@ -177,6 +178,5 @@ dt.toLocaleDateString("en", {
 });
 // 'Thu, Mar 16, 2023, 3:30 PM'
 ```
-
 
 
