@@ -91,6 +91,8 @@ dt.toLocaleString()                                 // '2023. 3. 19. 오후 9:12
 dt.toLocaleString('ko-KR')                          // '2023. 3. 19. 오후 9:12:30'
 dt.toLocaleString('en-US')                          // '3/19/2023, 9:12:30 PM'
 dt.toTimeString()                                   // '21:12:30 GMT+0900 (한국 표준시)'
+new Intl.DateTimeFormat("ko").format(date);         // '2023. 3. 19.'
+date.toLocaleDateString("ko")                       // '2023. 3. 19.'
 
 ```
 
@@ -98,7 +100,81 @@ dt.toTimeString()                                   // '21:12:30 GMT+0900 (한�
 # Date 계산
 ### 1달 전 구하기
 ```javascript
+const dt = new Date('2023-03-19 21:12:30') // Sun Mar 19 2023 21:12:30 GMT+0900 (한국 표준시)
 
+// 1달 전
+dt.setMonth(dt.getMonth() - 1)
+console.log(dt) // Sun Feb 19 2023 21:12:30 GMT+0900 (한국 표준시)
+
+// 1달 후
+dt.setMonth(dt.getMonth() + 1)
+console.log(dt) // Wed Apr 19 2023 21:12:30 GMT+0900 (한국 표준시)
+
+// 1달 전 (복사)
+const dt_month_ago = new Date(dt.getTime())        
+console.log(dt)                                    // Sun Mar 19 2023 21:12:30 GMT+0900 (한국 표준시)
+dt_month_ago.setMonth(dt_month_ago.getMonth() - 1) 
+console.log(dt)                                    // Sun Feb 19 2023 21:12:30 GMT+0900 (한국 표준시)
+```
+
+
+# INTL 
+ : Intl 객체는 각 언어에 맞는 문자비교, 숫자, 시간, 날짜비교를 제공하는, ECMAScript 국제화 API를 위한 이름공간입니다
+
+https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Intl
+
+```javascript
+const formatter = new Intl.RelativeTimeFormat("ko", {
+    numeric: "auto",
+});
+formatter.format(1, "day"); // 내일
+formatter.format(2, "day"); // 모레
+formatter.format(-2, "day"); // 그저께
+```
+
+```javascript
+const date = new Date(2019, 10, 12);
+
+date.toString()                             // 'Tue Nov 12 2019 00:00:00 GMT+0900 (한국 표준시)'
+new Intl.DateTimeFormat("ko").format(date); // '2019. 11. 12.'
+date.toLocaleDateString("ko");              // '2019. 11. 12.'
+date.toLocaleDateString("ko", {
+    dateStyle: "full",
+});                                         // '2019년 11월 12일 화요일'
+```
+
+```javascript
+const dt = new Date("2023-03-16 15:30:00");
+dt.toLocaleDateString("ko", {
+    minute: "numeric",
+    hour: "numeric",
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    weekday: "short",
+});
+// '2023년 3월 16일 (목) 오후 3:30'
+
+dt.toLocaleDateString("ko", {
+    minute: "numeric",
+    hour: "numeric",
+    day: "numeric",
+    month: "numeric",
+    year: "numeric",
+    weekday: "short",
+})
+// '2023. 3. 16. (목) 오후 3:30'
+
+dt.toLocaleDateString("en", {
+    minute: "numeric",
+    hour: "numeric",
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    weekday: "short",
+});
+// 'Thu, Mar 16, 2023, 3:30 PM'
+```
 
 
 
