@@ -12,7 +12,8 @@ typeof dt // object
 dt.aa = '123'
 console.dir(dt)
 
-// 정수값으로 변환
+// Date 객체 내부에 정수값은 없다.
+메서드를 사용해서 정수값을 만들 수는 있다.
 dt.getTime() // 1678970570197
 ```
 
@@ -22,7 +23,7 @@ dt.getTime() // 1678970570197
  - UTC(협정 세계시 Coordinated Universal Time): 국제 표준시, GMT와 혼용으로 사용
  - KST(한국 표준시 Korea Standard Time): UTC에서 9시간을 더한 시간
 
-UTC와 KST가 제대로 적용하지 않으면 괴로워진다!!
+UTC와 KST가 제대로 적용하지 않으면 괴로워진다!!!
 
 
 ```javascript
@@ -49,3 +50,55 @@ new Date("2020-3-26 10:00:00 GMT+9"); // 위와 동일
 ```
 
  <BR/>
+
+
+# Date 메서드
+
+### Date.now
+ : 현재 시간의 정수값 생성
+```javascript
+const now = Date.now(); // -> 1593971539112
+new Date(now); // -> Mon Jul 06 2020 02:52:19 GMT+0900 (대한민국 표준시)
+```
+
+### Date 객체 조회 메서드
+```javascript
+const dt = new Date('2023-03-19 21:12:30') // Sun Mar 19 2023 21:12:30 GMT+0900 (한국 표준시)
+dt.getFullYear() // 2023
+dt.getMonth() // 2
+dt.getDate() // 19
+dt.getHours() // 21
+dt.getMinutes() // 12
+dt.getSeconds() // 30
+dt.getMilliseconds() // 0
+dt.getDay() // 0 (일요일)
+```
+
+### Date 객체 -> number (milliseconds 정수값)
+```javascript
+dt.getTime()   // 1679227950000
+Date.parse(dt) // 1679227950000
+```
+
+### Date 객체 -> string
+```javascript
+dt.toDateString()                                   // 'Sun Mar 19 2023'
+dt.toString()                                       // 'Sun Mar 19 2023 21:12:30 GMT+0900 (한국 표준시)'
+dt.toISOString()                                    // '2023-03-19T12:12:30.000Z'
+today.toISOString().slice(0, 10);                   // '2023-03-19'
+today.toISOString().slice(0, 10).replace(/-/g, ""); // '20230319'
+dt.toLocaleString()                                 // '2023. 3. 19. 오후 9:12:30'
+dt.toLocaleString('ko-KR')                          // '2023. 3. 19. 오후 9:12:30'
+dt.toLocaleString('en-US')                          // '3/19/2023, 9:12:30 PM'
+dt.toTimeString()                                   // '21:12:30 GMT+0900 (한국 표준시)'
+
+```
+
+
+# Date 계산
+### 1달 전 구하기
+```javascript
+
+
+
+
