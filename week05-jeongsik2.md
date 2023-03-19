@@ -172,8 +172,8 @@ try {
  **투수: 에러 발생 또는 throw문** <BR/>
  **포수: catch문**
 
--> 에러 또는 throw문이 발생하면 상위 함수 방향으로 가까운 catch문에서 잡는다. (catch문이 없으면 에러로 강제 종료된다.)
-즉. 투수가 공을 던지면 가장 가까이 있는 포수가 공을 잡는다. (포수가 없으면 공놀이가 강제 종료된다.)
+-> 에러 또는 throw문이 발생하면 호출자 방향에서 가까운 catch문이 잡는다. (catch문이 없으면 에러로 강제 종료된다.)
+즉. 투수가 공을 던지면 가장 가까이 있는 포수가 공을 잡는다. (포수가 없으면 게임이 강제 종료된다.)
 
 ```javascript
 const f1 = () => {
@@ -218,4 +218,17 @@ try {
 } catch (err) {
   console.error(err);
 }
+
+// f1 catch 1
+// f1 finally
+// f2 catch 1
+// Error: f1에서 발생한 에러
+    // at f1 (<anonymous>:3:11)
+    // at f2 (<anonymous>:15:5)
+    // at f3 (<anonymous>:27:5)
+    // at <anonymous>:2:3
+// f2 catch 2
+// f2 finally
+// f3 try
+// f3 finally 2
 ```
