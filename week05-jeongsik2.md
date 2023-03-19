@@ -85,9 +85,174 @@ SyntaxError는 코드 구문 자체가 잘못된 경우 발생하는 예외입�
 
 <BR/>
 
-## 47.4 thorw
+## 47.4 throw문
+```javascript
+const err = new Error('i am error object')
+```
 
+```javascript
+try {
+  // 에러 객체를 생성했을 뿐 에러가 발생한건 아니다. 즉 catch문 실행 안됨
+  new Error('something wrong');
+} catch (error) {
+  console.log(error);
+}
+```
+
+```javascript
+try {
+  // 에러 객체를 던지면 catch 코드 블록이 실행되기 시작한다.
+  throw new Error('something wrong');
+} catch (error) {
+  console.log(error);
+}
+```
+
+```javascript
+const add = (x,y) => {
+    if (typeof x !== 'number') throw new TypeError('x must be a number!')
+
+    return x + y
+}
+
+add(1,2) // 3
+add('1',2) //Uncaught TypeError: x must be a number!
+            at add (<anonymous>:2:38)
+            at <anonymous>:1:1
+try {
+    add('1',2)
+} catch {
+    console.log('catch문 시작')
+    console.error(err)
+    console.log('catch문 끝')
+}
+// catch문 시작
+// Error: i am error object  // TypeError가 아니라 Error로 발생되네
+    at <anonymous>:1:13
+// catch문 끝
+```
 
 <BR/>
+
+## 47.5 에러의 전파
+```javascript
+const foo = () => {
+  throw Error('foo에서 발생한 에러'); // ④
+};
+
+const bar = () => {
+  foo(); // ③
+};
+
+const baz = () => {
+  bar(); // ②
+};
+
+try {
+  baz(); // ①
+} catch (err) {
+  console.error(err);
+}
+```
+
+
+![image](https://user-images.githubusercontent.com/63498876/226170943-d58806cf-74d3-4691-8f76-b2e027603677.png)
+
+
+```javascript
+const f1 = () => {
+  try {
+    console.log('f1 try 1')
+    throw Error('f1에서 발생한 에러');
+    console.log('f1 try 2')
+  } catch(err) {
+    console.log('f1 catch 1')
+    throw(err)
+    console.log('f1 catch 2')
+  }
+};
+
+const f1 = () => {
+  try {
+    console.log('f1 try 1')
+    throw Error('f1에서 발생한 에러');
+    console.log('f1 try 2')
+  } catch(err) {
+    console.log('f1 catch 1')
+    throw(err)
+    console.log('f1 catch 2')
+  }
+};
+
+const f2 = () => {
+  f1(); // ③
+};
+
+const f3 = () => {
+  f2(); // ②
+};
+
+const f3 = () => {
+  f2(); // ②
+};
+
+try {
+  baz(); // ①
+} catch (err) {
+  console.error(err);
+}
+```
+
 <BR/>
+ - 투수: 에러 발생 또는 throw문
+ - 포수: catch문
+
+-> 에러 또는 throw문이 발생하면 상위 함수 방향으로 가까운 catch문에서 잡는다. (catch문이 없으면 에러로 강제 종료된다.)
+즉. 투수가 공을 던지면 가장 가까이 있는 포수가 공을 잡는다. (포수가 없으면 공놀이가 강제 종료된다.)
+
+```javascript
+const f1 = () => {
+  try {
+    throw Error('f1에서 발생한 에러');
+    console.log('f1 try')
+  } catch(err) {
+    console.log('f1 catch 1')
+    throw(err)
+    console.log('f1 catch 2')
+  } finally {
+    console.log('f1 finally')
+  }
+};
+const f2 = () => {
+  try {
+    f1()
+    console.log('f2 try')
+  } catch(err) {
+    console.log('f2 catch 1')
+    console.error(err)
+    console.log('f2 catch 2')
+  } finally {
+    console.log('f2 finally')
+  }
+};
+const f3 = () => {
+  try {
+    f2()
+    console.log('f3 try')
+  } catch(err) {
+    console.log('f3 catch 1')
+    throw(err)
+    console.log('f3 catch 2')
+  } finally {
+    console.log('f3 finally 2')
+  }
+};
+
+try {
+  f3();
+} catch (err) {
+  console.error(err);
+}
+```
+
 <BR/>
