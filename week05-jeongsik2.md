@@ -77,7 +77,7 @@ new Array(-1); // RangeError: Invalid array length
 decodeURIComponent('%'); // URIError: URI malformed
 ```
 
-### SyntaxError는 try, catch 문으로 예외처리를 할 수 없다.
+**SyntaxError는 try, catch 문으로 예외처리를 할 수 없다.** <BR/>
 이유: try-catch 구문은 런타임 예외(Runtime Exception)를 처리하는 데 사용됩니다. <BR/>
 이러한 예외는 코드가 실행될 때 발생하는 예외로, 예측할 수 없는 상황에서 발생합니다. <BR/>
 SyntaxError는 코드 구문 자체가 잘못된 경우 발생하는 예외입니다. <BR/>
@@ -254,5 +254,3 @@ try {
   console.error(err);
 }
 ```
-
-<BR/>
