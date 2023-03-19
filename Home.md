@@ -36,6 +36,7 @@
 - [34장: 이터러블 @김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week05-yoochul2)
 
 # 6주차
-- [ @김용기](https://github.com/javascript-deep-dive-study-group/online/wiki/week06-yongki)
+- [42장: 비동기 프로그래밍 @김용기](https://github.com/javascript-deep-dive-study-group/online/wiki/week06-yongki1)
+- [43장: Ajax @김용기](https://github.com/javascript-deep-dive-study-group/online/wiki/week06-yongki2)
 - [ @김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week06-yoochul)
 - [46장: 제너레이터와 async/await @김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week06-jeongsik1)
