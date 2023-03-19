@@ -22,7 +22,7 @@
 
 ## 타이머 함수의 활용
 
-### 디바운스
+### A. 디바운스
 
 ![image](https://user-images.githubusercontent.com/53007747/224746890-0aee9b30-e1f8-4331-9c5a-b9cb35abb5bf.png)
 
@@ -42,7 +42,7 @@
 - input 요소에 입력된 값으로 ajax 요청하는 입력 필드 자동완성 UI 구현
 - 버튼 중복 클릭 방지 처리
 
-### 스로틀
+### B. 스로틀
 
 ![image](https://user-images.githubusercontent.com/53007747/224747002-24e9bfd2-0511-4b15-9863-d23cbde4fa41.png)
 
@@ -59,7 +59,7 @@
 - scroll 이벤트 처리
 - 무한 스크롤 UI 구현
 
-### 성능 최적화
+### C. 성능 최적화
 
 계산 작업이 실행되는 동안, 타이머 함수를 통해 다른 작업을 병행할 수 있습니다.
 
