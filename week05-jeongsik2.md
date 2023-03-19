@@ -142,6 +142,7 @@ try {
 <BR/>
 
 ## 47.5 에러의 전파
+
 ```javascript
 const foo = () => {
   throw Error('foo에서 발생한 에러'); // ④
@@ -166,53 +167,10 @@ try {
 ![image](https://user-images.githubusercontent.com/63498876/226170943-d58806cf-74d3-4691-8f76-b2e027603677.png)
 
 
-```javascript
-const f1 = () => {
-  try {
-    console.log('f1 try 1')
-    throw Error('f1에서 발생한 에러');
-    console.log('f1 try 2')
-  } catch(err) {
-    console.log('f1 catch 1')
-    throw(err)
-    console.log('f1 catch 2')
-  }
-};
-
-const f1 = () => {
-  try {
-    console.log('f1 try 1')
-    throw Error('f1에서 발생한 에러');
-    console.log('f1 try 2')
-  } catch(err) {
-    console.log('f1 catch 1')
-    throw(err)
-    console.log('f1 catch 2')
-  }
-};
-
-const f2 = () => {
-  f1(); // ③
-};
-
-const f3 = () => {
-  f2(); // ②
-};
-
-const f3 = () => {
-  f2(); // ②
-};
-
-try {
-  baz(); // ①
-} catch (err) {
-  console.error(err);
-}
-```
-
 <BR/>
- - 투수: 에러 발생 또는 throw문
- - 포수: catch문
+
+ **투수: 에러 발생 또는 throw문** <BR/>
+ **포수: catch문**
 
 -> 에러 또는 throw문이 발생하면 상위 함수 방향으로 가까운 catch문에서 잡는다. (catch문이 없으면 에러로 강제 종료된다.)
 즉. 투수가 공을 던지면 가장 가까이 있는 포수가 공을 잡는다. (포수가 없으면 공놀이가 강제 종료된다.)
