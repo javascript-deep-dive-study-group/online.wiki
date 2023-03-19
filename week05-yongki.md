@@ -67,12 +67,40 @@
 <img src="https://user-images.githubusercontent.com/53007747/226168988-ae3af3b0-eedd-4f7f-820e-52136a6cbc90.png" width="50%"/>
 </center>
 
+```js
+function startCPUHeavyTaskWithoutOptimization() {
+  let result = 0;
+
+  for (let i = 0; i < 30_0000_0000; i += 1) {
+    result += 1
+  }
+
+  return result;
+}
+```
+
 타이머 함수를 통해, 계산 작업이 실행되는 동안 다른 작업을 병행할 수 있습니다.
 
 <center>
 <img src="https://user-images.githubusercontent.com/53007747/226169055-37c54a2b-e773-46bb-a704-24ccab953609.png" width="50%"/>
 </center>
 
+```js
+function startCPUHeavyTaskWithOptimization() {
+  let result = 0;
+
+  for (let i = 0; i < 3; i += 1) {
+    setTimeout(() => {
+      for (let j = 0; j < 10_0000_0000; j += 1) {
+        result += 1
+      }
+    })
+  }
+
+  return result;
+}
+```
+
 ## 참고 문헌
 
-> [setTimeout으로 코드 성능 최적화하기 (자바스크립트 고급문법)](https://www.youtube.com/watch?v=BhlX-NcIrDU&t=274s)
+> [_setTimeout으로 코드 성능 최적화하기 (자바스크립트 고급문법)_](https://www.youtube.com/watch?v=BhlX-NcIrDU&t=274s)
