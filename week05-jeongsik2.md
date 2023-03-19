@@ -87,8 +87,11 @@ SyntaxError는 코드 구문 자체가 잘못된 경우 발생하는 예외입�
 
 ## 47.4 throw문
 ```javascript
+// 에러 객체 생성
 const err = new Error('i am error object')
 ```
+
+<BR/>
 
 ```javascript
 try {
@@ -99,6 +102,7 @@ try {
 }
 ```
 
+<BR/>
 ```javascript
 try {
   // 에러 객체를 던지면 catch 코드 블록이 실행되기 시작한다.
