@@ -6,7 +6,7 @@
 
 - Iterable protocol	
   - 이 프로토콜을 준수한 객체를 `이터러블` 이라고 한다
-  - 빌트인 Iterable 종류 ([[link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols#built-in_iterables)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols#built-in_iterables))
+  - 빌트인 Iterable 종류 ([link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols#built-in_iterables))
     - String, Array, TypedArray, Map, Set, and Segments
   - `Symbol.iterator` 를 프로퍼티 key로 사용한 메서드를 직접 구현하거나 프로토타입 체인을 통해 상속받은 객체이다.
   - `for...of` 문 으로 순회할 수 있으며 `스프레드 문법`과 `배열 디스트럭처링 할당`의 대상으로 사용할 수 있다.
@@ -15,7 +15,7 @@
   - 이터러블의 Symbol.iterator 메서드를 호출하면 iterator를 반환한다
   - next 메서드 소유
     - value와 done 프로퍼티 반환
-- iterable 과 iterator 차이 ([[링크](https://bbaktaeho-95.tistory.com/79)](https://bbaktaeho-95.tistory.com/79))
+- iterable 과 iterator 차이 ([링크](https://bbaktaeho-95.tistory.com/79))
   - iterable은 iterator를 리턴하는 \[Symbol.iterator\]\(\) 를 가진 값
   - iterator는 {value, done} 객체를 리턴하는 next() 를 가진 값입니다.
 
