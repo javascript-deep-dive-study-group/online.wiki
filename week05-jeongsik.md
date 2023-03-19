@@ -122,7 +122,7 @@ console.log(dt)  // Sun Feb 19 2023 21:12:30 GMT+0900 (한국 표준시)
 
 # INTL
  : Intl 객체는 각 언어에 맞는 문자비교, 숫자, 시간, 날짜비교를 제공하는, ECMAScript 국제화 API를 위한 네임스페이스입니다. <BR/>
-  나라별로 다른 포맷팅을 설정하는데 유용합니다. (유저가 다양한 출신의 국가일 때 사용하면 유용할 것으로 기대됩니다.)
+  나라별로 다른 포맷팅을 설정하는데 유용합니다. (다양한 국가출신의 유저에게 서비스를 제공할 때 사용하면 유용할 것으로 기대됩니다.)
 
 https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Intl
 
