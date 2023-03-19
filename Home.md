@@ -38,4 +38,4 @@
 # 6주차
 - [ @김용기](https://github.com/javascript-deep-dive-study-group/online/wiki/week06-yongki)
 - [ @김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week06-yoochul)
-- [ @김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week06-jeongsik)
+- [46장: 제너레이터와 async/await @김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week06-jeongsik1)
