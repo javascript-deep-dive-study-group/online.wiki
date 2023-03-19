@@ -95,10 +95,10 @@ const err = new Error('i am error object')
 
 ```javascript
 try {
-  // 에러 객체를 생성했을 뿐 에러가 발생한건 아니다. 즉 catch문 실행 안됨
+  // 에러 객체를 생성했을 뿐 에러가 발생한건 아니다.
   new Error('something wrong');
-} catch (error) {
-  console.log(error);
+} catch (error) { // catch문 실행 안됨
+  console.log(error); 
 }
 ```
 
@@ -108,7 +108,7 @@ try {
 try {
   // 에러 객체를 던지면 catch 코드 블록이 실행되기 시작한다.
   throw new Error('something wrong');
-} catch (error) {
+} catch (error) { // catch문 실행 됨
   console.log(error);
 }
 ```
@@ -134,7 +134,7 @@ try {
     console.log('catch문 끝')
 }
 // catch문 시작
-// Error: i am error object  // TypeError가 아니라 Error로 발생되네
+// Error: i am error object  // TypeError가 아니라 Error로 표기됨 (예외처리된 에러라서)
     at <anonymous>:1:13
 // catch문 끝
 ```
