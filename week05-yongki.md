@@ -61,7 +61,7 @@
 
 ### C. 성능 최적화
 
-다음과 같은 오랜 시간이 걸리는 계산 작업이 있다고 하였을 때,
+다음과 같이 오랜 시간이 걸리는 계산 작업으로 인해 다른 작업이 수행되지 못할 때,
 
 <center>
 <img src="https://user-images.githubusercontent.com/53007747/226168988-ae3af3b0-eedd-4f7f-820e-52136a6cbc90.png" width="50%"/>
