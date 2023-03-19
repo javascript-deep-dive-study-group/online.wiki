@@ -30,6 +30,7 @@
 
 # 5주차
 - [30장: Date @김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week05-jeongsik1)
+- [30장: Date @김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week05-jeongsik)
 - [47장: 에러 처리 @김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week05-jeongsik2)
 - [41장: 타이머 @김용기](https://github.com/javascript-deep-dive-study-group/online/wiki/week05-yongki)
 - [31장: RegExp @김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week05-yoochul1)
