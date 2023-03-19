@@ -61,7 +61,17 @@
 
 ### C. 성능 최적화
 
-계산 작업이 실행되는 동안, 타이머 함수를 통해 다른 작업을 병행할 수 있습니다.
+다음과 같은 오랜 시간이 걸리는 계산 작업이 있다고 하였을 때,
+
+<center>
+<img src="https://user-images.githubusercontent.com/53007747/226168988-ae3af3b0-eedd-4f7f-820e-52136a6cbc90.png" width="50%"/>
+</center>
+
+타이머 함수를 통해, 계산 작업이 실행되는 동안 다른 작업을 병행할 수 있습니다.
+
+<center>
+<img src="https://user-images.githubusercontent.com/53007747/226169055-37c54a2b-e773-46bb-a704-24ccab953609.png" width="50%"/>
+</center>
 
 ## 참고 문헌
 
