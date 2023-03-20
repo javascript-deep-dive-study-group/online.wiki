@@ -42,6 +42,7 @@ Callback Queue는
 
 ```
 Callback Queue에 할당된 함수를 순서에 맞춰 Call Stack에 할당합니다.
+이때, Call Stack은 빈 상태여야 합니다.
 ```
 
 발표자료를 통해 동작을 이해해보겠습니다.
