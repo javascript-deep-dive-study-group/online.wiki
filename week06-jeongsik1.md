@@ -7,7 +7,6 @@
     -> Generator는 코드 장황하고 가독성 나쁨. 무엇보다 어려움. <BR/>
 - ES8: async, await 등장 (비동기를 마치 동기처럼 사용해서 쉽고 가독성이 좋음)
 
- <BR/>
 
 ```javascript
 const p = new Promise((res) => res("this is promiseResult"))
