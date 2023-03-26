@@ -59,7 +59,7 @@ result
 ![image](https://user-images.githubusercontent.com/63498876/227756888-7aa1ebdd-da4c-4e50-a0df-4526de635866.png)
 
 
-**async/await ** <BR/>
+**async/await** <BR/>
 ```javascript
 const add = async(x,y) => x + y
 
