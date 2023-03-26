@@ -1,6 +1,7 @@
 # 스프레드 문법
  - 스프레드 문법 사용할 수 있는 대상: 이터러블 (Array, String, Map, Set 등 for...of문 순회 가능한 이터러블)
- - 스프레드 문법의 결과: **값들의 목록 (값이 아님!)** ex) 1 2 3
+ - 스프레드 문법의 결과: **값들의 목록 (값이 아님!)** 
+ - ex) 1 2 3
  
 스프레드 문법 예시
 ```javascript
@@ -32,6 +33,7 @@ Math.max(1,2,3); // 3
 Math.max(...arr); // 3
 ```
 
+<BR/>
 
 ## 배열 리터럴 내부에서 사용하기
 
@@ -43,6 +45,8 @@ console.log(arr); // [1, 2, 3, 4]
 var arr = [...[1, 2], ...[3, 4]]; // ES6
 console.log(arr); // [1, 2, 3, 4]
 ```
+
+<BR/>
 
 **splice**
 ```javascript
@@ -65,6 +69,8 @@ a1.splice(1,2,...a2)
 console.log(a1); // [1, 'a', 'b', 'c', 'd', 4, 5, 6, 7]
 ```
 
+<BR/>
+
 **배열 복사 (깊은 복사)**
 ```javascript
 // ES5
@@ -83,6 +89,7 @@ console.log(copy); // [1, 2]
 console.log(copy === origin); // false
 ```
 
+<BR/>
 
 **이터러블을 배열로 변환**
 ```javascript
@@ -107,6 +114,8 @@ function sum() {
 
 console.log(sum(1, 2, 3)); // 6
 ```
+
+<BR/>
 
 ## 객체 리터럴 내부에서 사용하기
 ```javascript
