@@ -71,3 +71,86 @@ try {
     console.log('코드 종료')
 )
 ```
+
+
+ <BR/>
+
+# 제너레이터
+ - 제너레이터는 함수이다. (특이한 함수)
+ - 함수 호출자에게 함수 실행의 제어권을 양도할 수 있다.
+   함수가 호출되면 일반 함수는 더 이상 제어할 수 없는 반면, 제너레이터 함수는 가능하다. (멈출수도, 다시 시작할 수도, 인수를 넘길 수도 있다.)
+ - 제너레이터 함수 호출시 함수 내 코드가 실행되는게 아닌 제너레이터 객체를 반환한다.
+ - 화살표 함수 사용 불가, 생성자 함수로 호출 불가
+
+## 제너레이터 함수 정의
+
+```javascript
+// 제너레이터 함수 선언문
+function* genDecFunc() {
+    yield 1;
+}
+
+// 제너레이터 함수 표현식
+const genExpFunc = function* () {
+    yield 1;
+};
+
+// 제너레이터 메서드
+const obj = {
+    *genObjMethod() {
+        yield 1;
+    },
+};
+
+// 제너레이터 클래스 메서드
+class MyClass {
+    *genClsMethod() {
+        yield 1;
+    }
+}
+
+// 키워드 표기 방법
+function* genFunc() { yield 1 } // 권장
+function * genFunc() { yield 1 }
+function *genFunc() { yield 1 }
+function*genFunc() { yield 1 }
+```
+
+## 제너레이터 객체
+ - 제너레이터 함수 호출시 함수 내 코드가 실행되는게 아닌 제너레이터 객체를 반환한다.
+ - 제너레이터 객체는 이터러블이면서 이터레이터이다.
+ - return, throw 메서드를 갖는다.
+
+
+```javascript
+function* genFunc() {
+    try {
+        yield 1;
+        yield 2;
+        yield 3;
+    } catch (e) {
+        console.error(e);
+    }
+}
+
+const generator = genFunc();   // 제너레이터 객체
+
+console.log(generator.next()); // {value: 1, done: false}
+console.log(generator.next()); // {value: 2, done: false}
+console.log(generator.next()); // {value: 3, done: false}
+console.log(generator.next()); // {value: undefined, done: true}
+```
+
+```javascript
+function* genFunc() {
+    const x = yield 1;
+    const y = yield x + 10;
+    return x + y;
+}
+
+const generator = genFunc(0);   // 제너레이터 객체
+console.log(generator.next()); // {value: 1, done: false}
+console.log(generator.next(10)); // {value: 20, done: false}
+console.log(generator.next(20)); // {value: 30, done: false}
+console.log(generator.next()); // {value: undefined, done: true}
+```
