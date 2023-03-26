@@ -27,8 +27,11 @@ console.log(...{ a: 1, b: 2 });
 const arr = [1,2,3]
 Math.max([1,2,3]); // -> NaN
 Math.max(arr); // -> NaN
+
+// ES5
 Math.max.apply(null, arr); // 3 (옛날 방식)
 
+// ES6
 Math.max(1,2,3); // 3 
 Math.max(...arr); // 3
 ```
@@ -39,10 +42,12 @@ Math.max(...arr); // 3
 
 **concat**
 ```javascript
-var arr = [1, 2].concat([3, 4]);  // ES5
+// ES5
+var arr = [1, 2].concat([3, 4]); 
 console.log(arr); // [1, 2, 3, 4]
 
-var arr = [...[1, 2], ...[3, 4]]; // ES6
+// ES6
+var arr = [...[1, 2], ...[3, 4]];
 console.log(arr); // [1, 2, 3, 4]
 ```
 
@@ -53,20 +58,21 @@ console.log(arr); // [1, 2, 3, 4]
 const arr1 = [1, 4];
 const arr2 = [2, 3];
 
-Array.prototype.splice.apply(arr1, [1, 0].concat(arr2));  // ES5
+// ES5
+Array.prototype.splice.apply(arr1, [1, 0].concat(arr2)); 
 console.log(arr1); // [1, 2, 3, 4]
 
-// case1)
-arr1.splice(1, 0, ...arr2);   // ES6
+// ES6
+arr1.splice(1, 0, ...arr2); 
 console.log(arr1); // [1, 2, 3, 4]
 
 // case2)
-var a1 = [1,2,3,4,5,6,7]
-var a2 = ['a','b','c','d']
+var arr2 = [1,2,3,4,5,6,7]
+var arr3 = ['a','b','c','d']
 
 // 해석 a1의 index 1부터 2개를 제거하고 그 사이에 a2 스프레드 문법 결과를 삽입
-a1.splice(1,2,...a2)
-console.log(a1); // [1, 'a', 'b', 'c', 'd', 4, 5, 6, 7]
+arr2.splice(1,2,...arr3)
+console.log(arr2); // [1, 'a', 'b', 'c', 'd', 4, 5, 6, 7]
 ```
 
 <BR/>
