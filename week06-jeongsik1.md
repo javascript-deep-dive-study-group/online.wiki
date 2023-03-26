@@ -132,13 +132,24 @@ function* genFunc() {
         console.error(e);
     }
 }
+// next 메서드
+const generator1 = genFunc();   // 제너레이터 객체 생성
+console.log(generator1.next()); // {value: 1, done: false}
+console.log(generator1.next()); // {value: 2, done: false}
+console.log(generator1.next()); // {value: 3, done: false}
+console.log(generator1.next()); // {value: undefined, done: true}
 
-const generator = genFunc();   // 제너레이터 객체
+// throw 메서드
+const generator2 = genFunc();   // 제너레이터 객체 생성
+console.log(generator2.next()); // {value: 1, done: false}
+console.log(generator2.throw('Error!!')); // {value: undefiend, done: true}
+console.log(generator2.next()); // {value: undefined, done: true}
 
-console.log(generator.next()); // {value: 1, done: false}
-console.log(generator.next()); // {value: 2, done: false}
-console.log(generator.next()); // {value: 3, done: false}
-console.log(generator.next()); // {value: undefined, done: true}
+// return 메서드
+const generator3 = genFunc();   // 제너레이터 객체 생성
+console.log(generator3.next()); // {value: 1, done: false}
+console.log(generator3.return('return!')); // {value: 'return!', done: true}
+console.log(generator3next()); // {value: undefined, done: true}
 ```
 
 ```javascript
