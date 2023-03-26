@@ -65,5 +65,62 @@ a1.splice(1,2,...a2)
 console.log(a1); // [1, 'a', 'b', 'c', 'd', 4, 5, 6, 7]
 ```
 
-**배열 복사**
+**배열 복사 (깊은 복사)**
 ```javascript
+// ES5
+var origin = [1, 2];
+var copy = origin.slice();
+
+console.log(copy); // [1, 2]
+console.log(copy === origin); // false
+
+
+// ES6
+const origin = [1, 2];
+const copy = [...origin];
+
+console.log(copy); // [1, 2]
+console.log(copy === origin); // false
+```
+
+
+**이터러블을 배열로 변환**
+```javascript
+// ES5
+function sum() {
+  // 이터러블이면서 유사 배열 객체인 arguments를 배열로 변환
+  var args = Array.prototype.slice.call(arguments);
+
+  return args.reduce(function (pre, cur) {
+    return pre + cur;
+  }, 0);
+}
+
+console.log(sum(1, 2, 3)); // 6
+
+
+// ES6
+function sum() {
+  // 이터러블이면서 유사 배열 객체인 arguments를 배열로 변환
+  return [...arguments].reduce((pre, cur) => pre + cur, 0);
+}
+
+console.log(sum(1, 2, 3)); // 6
+```
+
+## 객체 리터럴 내부에서 사용하기
+```javascript
+// 스프레드 프로퍼티
+// 객체 복사(얕은 복사) (참고: 객체 내 객체가 없다면 깊은 복사)
+const obj = { x: 1, y: 2 };
+const copy = { ...obj };
+console.log(copy); // { x: 1, y: 2 }
+console.log(obj === copy); // false
+
+// 객체 병합
+const merged = { x: 1, y: 2, ...{ a: 3, b: 4 } };
+console.log(merged); // { x: 1, y: 2, a: 3, b: 4 }
+
+const merged = { ...{ x: 1, y: 2 }, ...{ y: 10, z: 3 } };
+console.log(merged); // { x: 1, y: 10, z: 3 }
+```
