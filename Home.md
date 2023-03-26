@@ -41,4 +41,5 @@
 - [45장: 프로미스 @김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week06-yoochul1)
 - [48장: 모듈 @김유철](https://github.com/javascript-deep-dive-study-group/online/wiki/week06-yoochul2)
 - [46장: 제너레이터와 async/await @김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week06-jeongsik1)
+- [35장: 스프레드 문법 @김정식](https://github.com/javascript-deep-dive-study-group/online/wiki/week06-jeongsik2)
 
