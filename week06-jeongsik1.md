@@ -9,12 +9,14 @@
 
 
 ```javascript
-const p = new Promise((rlv) => rlv("this is promiseResult"))
+const p = new Promise((res) => res("this is promiseResult"))
 
 console.log(p)        // Promise {<fulfilled>....
 console.log(typeof p) // 'object'
 console.log(await p)  // 'this is promiseResult'
 ```
+
+<BR/>
 
 ![image](https://user-images.githubusercontent.com/63498876/227756121-e3ef022d-ee57-423e-bbf6-eada99e606b5.png)
 
@@ -43,7 +45,7 @@ console.log(await p) // "this is promiseResult"
 <BR/>
 
 ## 에러 처리
-### Promise
+**Promise** <BR/>
 ```javascript
 const add = (x,y) => {
     return new Promise(res => res(x+y))
@@ -57,7 +59,7 @@ result
 ![image](https://user-images.githubusercontent.com/63498876/227756888-7aa1ebdd-da4c-4e50-a0df-4526de635866.png)
 
 
-### async/await (try, catch, finally)
+**async/await ** <BR/>
 ```javascript
 const add = async(x,y) => x + y
 
