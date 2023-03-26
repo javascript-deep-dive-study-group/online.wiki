@@ -2,11 +2,12 @@
 
 ## async/await를 사용하는 이유.
 - ES6 이전: 비동기로 콜백 함수 (콜백헬, 콜백함수 에러처리 어려움)
-- ES6: Promise, Generator 사용해서 비동기 처리
-    -> Promise는 promiseResult를 사용하거나 에러처리 시 후속 처리 메서드 사용 필요 (복잡하고 가독성 좋지 않음)
-    -> Generator는 코드 장황하고 가독성 나쁨. 무엇보다 어려움.
+- ES6: Promise, Generator 사용해서 비동기 처리 <BR/>
+    -> Promise는 promiseResult를 사용하거나 에러처리 시 후속 처리 메서드 사용 필요 (복잡하고 가독성 좋지 않음) <BR/>
+    -> Generator는 코드 장황하고 가독성 나쁨. 무엇보다 어려움. <BR/>
 - ES8: async, await 등장 (비동기를 마치 동기처럼 사용해서 쉽고 가독성이 좋음)
 
+ <BR/>
 
 ```javascript
 const p = new Promise((res) => res("this is promiseResult"))
