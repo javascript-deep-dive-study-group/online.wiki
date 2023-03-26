@@ -23,7 +23,9 @@ console.log(await p)  // 'this is promiseResult'
 <BR/>
 
 ## async 함수
-async 키워드를 사용한 함수는 **반드시 Promise를 반환한다. **
+async 키워드를 사용한 함수는 **반드시 Promise를 반환한다.** <BR/>
+await 또는 then 메서드를 사용해서 함수를 비동기를 관리하기 위해선 async가 필요하다.
+
 
 <BR/>
 
