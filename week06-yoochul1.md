@@ -126,11 +126,11 @@ try {
 
 fulfilled된 프로미스
 
-![image-20230324093859862](./typora_assets/image-20230324093859862.png)
+![image-20230324093859862](https://user-images.githubusercontent.com/49010295/227774109-63e81a03-0648-4ad5-95a8-8bda18cd123b.png)
 
 ### reject
 
-![image-20230324093916691](./typora_assets/image-20230324093916691.png)
+![image-20230324093916691](https://user-images.githubusercontent.com/49010295/227774124-35664855-167a-4d0b-bd17-7f88e528b529.png)
 
 앞선 만든 get을 다시 구현한다면,
 
