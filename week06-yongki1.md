@@ -1,4 +1,4 @@
-# 42장 비동기 프로그래밍
+# 42장: 비동기 프로그래밍
 
 <img src="https://user-images.githubusercontent.com/53007747/226264611-706dcf20-3b9e-4683-9dc4-aca8178fe680.png" width="250px"/>
 
@@ -36,6 +36,7 @@ Callback Queue는
 
 ```
 비동기 처리가 끝난 후 실행되어야 할 콜백 함수가 차례로 할당됩니다.
+Task Queue, Event Queue 등 동일한 의미에 다양한 형태로 설명됩니다.
 ```
 
 이벤트 루프는
