@@ -18,7 +18,7 @@ console.log(await p)  // 'this is promiseResult'
 
 <BR/>
 
-![image](https://user-images.githubusercontent.com/63498876/227756121-e3ef022d-ee57-423e-bbf6-eada99e606b5.png)
+![image](https://user-images.githubusercontent.com/63498876/227757304-55c575bc-454b-4e45-bd00-9fa5376983d0.png)
 
 <BR/>
 
@@ -56,8 +56,6 @@ result
     .catch((err) => console.error(err))
     .finally((err) => console.log('코드종료'))
 ```
-![image](https://user-images.githubusercontent.com/63498876/227756888-7aa1ebdd-da4c-4e50-a0df-4526de635866.png)
-
 
 **async/await** <BR/>
 ```javascript
