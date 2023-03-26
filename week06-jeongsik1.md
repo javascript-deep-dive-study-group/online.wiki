@@ -152,6 +152,9 @@ console.log(generator3.return('return!')); // {value: 'return!', done: true}
 console.log(generator3next()); // {value: undefined, done: true}
 ```
 
+<BR/>
+
+**호출자에서 인수값 제어하기**
 ```javascript
 function* genFunc() {
     const x = yield 1;
