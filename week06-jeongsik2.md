@@ -1,0 +1,69 @@
+# 스프레드 문법
+ - 스프레드 문법 사용할 수 있는 대상: 이터러블 (Array, String, Map, Set 등 for...of문 순회 가능한 이터러블)
+ - 스프레드 문법의 결과: **값들의 목록 (값이 아님!)** ex) 1 2 3
+ 
+스프레드 문법 예시
+```javascript
+// 배열 -> 스프레드 결과
+console.log(...[1, 2, 3]); // 1 2 3
+
+// 문자열 -> 스프레드 결과
+console.log(...'Hello'); // H e l l o
+
+// Map, Set -> 스프레드 결과
+console.log(...new Map([['a', '1'], ['b', '2']])); // [ 'a', '1' ] [ 'b', '2' ]
+console.log(...new Set([1, 2, 3])); // 1 2 3
+
+// 객체(이터러블x) -> 스프레드 결과
+console.log(...{ a: 1, b: 2 });
+// TypeError: Found non-callable @@iterator
+```
+
+<BR/>
+
+## 함수 호출문의 인수 목록에서 사용하기
+```javascript
+const arr = [1,2,3]
+Math.max([1,2,3]); // -> NaN
+Math.max(arr); // -> NaN
+Math.max.apply(null, arr); // 3 (옛날 방식)
+
+Math.max(1,2,3); // 3 
+Math.max(...arr); // 3
+```
+
+
+## 배열 리터럴 내부에서 사용하기
+
+**concat**
+```javascript
+var arr = [1, 2].concat([3, 4]);  // ES5
+console.log(arr); // [1, 2, 3, 4]
+
+var arr = [...[1, 2], ...[3, 4]]; // ES6
+console.log(arr); // [1, 2, 3, 4]
+```
+
+**splice**
+```javascript
+const arr1 = [1, 4];
+const arr2 = [2, 3];
+
+Array.prototype.splice.apply(arr1, [1, 0].concat(arr2));  // ES5
+console.log(arr1); // [1, 2, 3, 4]
+
+// case1)
+arr1.splice(1, 0, ...arr2);   // ES6
+console.log(arr1); // [1, 2, 3, 4]
+
+// case2)
+var a1 = [1,2,3,4,5,6,7]
+var a2 = ['a','b','c','d']
+
+// 해석 a1의 index 1부터 2개를 제거하고 그 사이에 a2 스프레드 문법 결과를 삽입
+a1.splice(1,2,...a2)
+console.log(a1); // [1, 'a', 'b', 'c', 'd', 4, 5, 6, 7]
+```
+
+**배열 복사**
+```javascript
