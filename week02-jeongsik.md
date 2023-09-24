@@ -95,6 +95,7 @@ function Person(name) {
 const me = new Person("Lee");
 
 console.log(me.__proto__ === Person.prototype); // true
+console.log(me.__proto__ === Object.getPrototypeOf(me)); // true
 console.log(Object.getPrototypeOf(me) === Person.prototype); // true
 console.log(me.constructor === Person); // true
 ```
