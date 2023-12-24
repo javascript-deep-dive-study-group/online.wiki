@@ -37,7 +37,7 @@ Promise만 있던 시절에는 then을 사용해서 인수로 불러야만 promi
 ```javascript
 const p = new Promise((rlv) => rlv("this is promiseResult"))
 p.then(
-    (v) => console.log(v), // v의 인수로 Promise의 promiseResult값인 "this is promiseResult"가 들어온다. (상태가 resolve인 경우)
+    (v) => console.log(v), // v의 인수로 Promise의 promiseResult값인 "this is promiseResult"가 들어온다. (상태가 fulfilled인 경우)
     (e) => console.error(e) // e의 인수로Promise의 promiseResult값인 error 객체가 들어온다. (상태가 rejected인 경우)
 )
 
